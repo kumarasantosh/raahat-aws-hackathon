@@ -1,0 +1,5436 @@
+[
+  {
+    "code": "001",
+    "name": "Delhi Gate (GF)-Handicapped, (FF & SF)-Children Drug Rehabilitation Centre",
+    "type": "RCC BUILDING",
+    "tags": [
+      "handicapped",
+      "deaddiction"
+    ],
+    "capacity": 150,
+    "lat": 28.64,
+    "lng": 77.24,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "002",
+    "name": "Katra Maula Bux, Roshanara Road.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 310,
+    "lat": 28.674,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 37,
+    "reportedLastNight": true
+  },
+  {
+    "code": "003",
+    "name": "Kabool Nagar Shahdra",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 60,
+    "lat": 28.685,
+    "lng": 77.29,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "004",
+    "name": "Sarai Pipal Thala, 1st Floor, Adarsh Nagar",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 200,
+    "lat": 28.718,
+    "lng": 77.172,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 44,
+    "reportedLastNight": true
+  },
+  {
+    "code": "005",
+    "name": "Shahzada Bagh",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 220,
+    "lat": 28.681,
+    "lng": 77.171,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 34,
+    "reportedLastNight": true
+  },
+  {
+    "code": "006",
+    "name": "S.P. Mukharjee Market",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "007",
+    "name": "Lahori Gate",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 350,
+    "lat": 28.658,
+    "lng": 77.217,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "008",
+    "name": "Raja Garden-08",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 130,
+    "lat": 28.655,
+    "lng": 77.125,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 29,
+    "reportedLastNight": true
+  },
+  {
+    "code": "009",
+    "name": "R - Block Mangolpuri.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 190,
+    "lat": 28.695,
+    "lng": 77.085,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 35,
+    "reportedLastNight": true
+  },
+  {
+    "code": "010",
+    "name": "Nizamuddin Basti near Hazrat Nizamuddin Dargah (F.F.)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 300,
+    "lat": 28.591,
+    "lng": 77.242,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "011",
+    "name": "Fatehpuri Old Delhi Railway Station",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 450,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "013",
+    "name": "Prop. NO. 10615, Jhandewalan Road",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 90,
+    "lat": 28.65,
+    "lng": 77.204,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "014",
+    "name": "Property No. 10788-89, Jhandewalan, Road",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.65,
+    "lng": 77.204,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 21,
+    "reportedLastNight": true
+  },
+  {
+    "code": "015",
+    "name": "Prop. No. 6108, Gali Ravi Dass",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.646,
+    "lng": 77.214,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 7,
+    "reportedLastNight": true
+  },
+  {
+    "code": "016",
+    "name": "Gali Tel Mill, Nabi Karim",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 80,
+    "lat": 28.646,
+    "lng": 77.214,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "018",
+    "name": "Community Hall, Regharpura, Karol Bagh (Ladies Shelter)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "women"
+    ],
+    "capacity": 110,
+    "lat": 28.652,
+    "lng": 77.188,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "020",
+    "name": "Kabir Basti Malka Ganj.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 110,
+    "lat": 28.678,
+    "lng": 77.206,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "021",
+    "name": "Ist Floor community Hall Sarai Phoosh",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 60,
+    "lat": 28.667,
+    "lng": 77.215,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "022",
+    "name": "Phool Mandi Building, Mori Gate",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 250,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 24,
+    "reportedLastNight": true
+  },
+  {
+    "code": "023",
+    "name": "759/1 Chabi Ganj Community center",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 280,
+    "lat": 28.666,
+    "lng": 77.229,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "024",
+    "name": "Kotla Mubarakpur, Ground Floor, De-addiction (Men)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "deaddiction"
+    ],
+    "capacity": 80,
+    "lat": 28.572,
+    "lng": 77.224,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 31,
+    "reportedLastNight": true
+  },
+  {
+    "code": "025",
+    "name": "At Property No.1546-51/VIII.( Gali Borian, Ajmere Gate)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 120,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "026",
+    "name": "Community Center Hanuman Mandir Yamuna Bazar (First Floor)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 210,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "027",
+    "name": "Ganda Nallah (1st Floor) MCD Community Center, Kashmire Gate",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.666,
+    "lng": 77.229,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "028",
+    "name": "Commercial Building, Motia Khan",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 540,
+    "lat": 28.65,
+    "lng": 77.204,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "029",
+    "name": "Chamelian Road, 6562/XIV",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 60,
+    "lat": 28.65,
+    "lng": 77.204,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 16,
+    "reportedLastNight": true
+  },
+  {
+    "code": "030",
+    "name": "Property No. 9090/XV, Gali No.2, Multani Dhanda, Pahar Ganj.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 30,
+    "lat": 28.646,
+    "lng": 77.214,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "032",
+    "name": "9386-87/XV, Pahar Ganj",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.646,
+    "lng": 77.214,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "034",
+    "name": "L-Block, Pratap Nagar, Near Shastri Nagar",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 220,
+    "lat": 28.666,
+    "lng": 77.197,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 27,
+    "reportedLastNight": true
+  },
+  {
+    "code": "035",
+    "name": "Kharian Mohalla, Roshanara Road.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 210,
+    "lat": 28.674,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "036",
+    "name": "Kilokari Village near circle office, Ring Road",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 90,
+    "lat": 28.579,
+    "lng": 77.263,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 62,
+    "reportedLastNight": true
+  },
+  {
+    "code": "037",
+    "name": "Tank Road, Bapa Nagar, Karol Bagh.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.652,
+    "lng": 77.188,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 11,
+    "reportedLastNight": true
+  },
+  {
+    "code": "038",
+    "name": "A-Block Motia Khan",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 30,
+    "lat": 28.65,
+    "lng": 77.204,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "039",
+    "name": "Padam Nagar",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.666,
+    "lng": 77.197,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "041",
+    "name": "Sector-3, PH-I, Dwarka",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.605,
+    "lng": 77.047,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "042",
+    "name": "Sector-3, PH-II, Dwarka",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.605,
+    "lng": 77.047,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 7,
+    "reportedLastNight": true
+  },
+  {
+    "code": "043",
+    "name": "Sector-1, Dwarka",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.605,
+    "lng": 77.047,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 26,
+    "reportedLastNight": true
+  },
+  {
+    "code": "045",
+    "name": "Bawana Relocation Scheme Block E Bawana.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.797,
+    "lng": 77.035,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 43,
+    "reportedLastNight": true
+  },
+  {
+    "code": "046",
+    "name": "Rohini Sector-26, Rohini",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.741,
+    "lng": 77.111,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 26,
+    "reportedLastNight": true
+  },
+  {
+    "code": "048",
+    "name": "Site & Services Plots at HMP Khayala",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.652,
+    "lng": 77.095,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "049",
+    "name": "At open air theater Community Hall at 2541-51/VIII, Gali Lajpat, Shankar Gali.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 130,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "050",
+    "name": "Kasturba Nagar Shahdara Near Cremation Ground",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 110,
+    "lat": 28.672,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 27,
+    "reportedLastNight": true
+  },
+  {
+    "code": "051",
+    "name": "At property No.2819/VIII, Turkman Gate, Gali Shanker",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 11,
+    "reportedLastNight": true
+  },
+  {
+    "code": "053",
+    "name": "At property No.797/VIII, Kundewalan.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 40,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "054",
+    "name": "3329-30/XI., Delhi Gate",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.64,
+    "lng": 77.24,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "055",
+    "name": "Block-III Dakshinpuri, (F.F.) Near Thana Amedkar Road (Drug addicts)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "deaddiction"
+    ],
+    "capacity": 110,
+    "lat": 28.516,
+    "lng": 77.238,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 33,
+    "reportedLastNight": true
+  },
+  {
+    "code": "056",
+    "name": "At Ist floor property no.1675/VIII, Himmat Garh.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "058",
+    "name": "811/1 Kashmere Gate",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.666,
+    "lng": 77.229,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "059",
+    "name": "Aruna colony Majnu ka Tilla Community Hall",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.7,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 23,
+    "reportedLastNight": true
+  },
+  {
+    "code": "062",
+    "name": "Sunlight Colony-I, Community Hall",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 90,
+    "lat": 28.579,
+    "lng": 77.263,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "063",
+    "name": "Community Hall Kalkaji",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 80,
+    "lat": 28.539,
+    "lng": 77.26,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "064",
+    "name": "F-Block, New Seemapuri",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.683,
+    "lng": 77.32,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "065",
+    "name": "Kotla Mubrakpur, First Floor (Drug addicts)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "deaddiction"
+    ],
+    "capacity": 80,
+    "lat": 28.572,
+    "lng": 77.224,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 50,
+    "reportedLastNight": true
+  },
+  {
+    "code": "066",
+    "name": "Hall No. 4, Fatehpuri",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 150,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "067",
+    "name": "Night Shelter Bldg. Extn at R Block Mangolpuri",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 150,
+    "lat": 28.695,
+    "lng": 77.085,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 33,
+    "reportedLastNight": true
+  },
+  {
+    "code": "068",
+    "name": "Azad Pur BVK",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.707,
+    "lng": 77.181,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "069",
+    "name": "Trilokpuri BVK Block 31 mear Gas Godwn",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 40,
+    "lat": 28.612,
+    "lng": 77.305,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "070",
+    "name": "Seelampur BVK, Kabari Market.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 80,
+    "lat": 28.669,
+    "lng": 77.267,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 28,
+    "reportedLastNight": true
+  },
+  {
+    "code": "071",
+    "name": "Vishwas Nagar BVK Sanjay Amar Colony",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 40,
+    "lat": 28.672,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 11,
+    "reportedLastNight": true
+  },
+  {
+    "code": "072",
+    "name": "BVK D-4 Block Sultanpuri.",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 30,
+    "lat": 28.703,
+    "lng": 77.065,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 11,
+    "reportedLastNight": true
+  },
+  {
+    "code": "074",
+    "name": "BVK Goyala Diary, Near Dwarka",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.584,
+    "lng": 77.005,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "075",
+    "name": "Khazan Basti Maya Puri",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 80,
+    "lat": 28.624,
+    "lng": 77.122,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "076",
+    "name": "BVK (Ist Floor) Water Tank No.2 Udyog Nagar, Peeragarhi",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 90,
+    "lat": 28.679,
+    "lng": 77.079,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "077",
+    "name": "Gokalpuri",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.702,
+    "lng": 77.286,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "078",
+    "name": "Sarai Pipal Thala, 2nd Floor (Shifted from Parcel House, Adarsh Nagar)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 200,
+    "lat": 28.718,
+    "lng": 77.172,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "089",
+    "name": "Mori Gate- BVK",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "176",
+    "name": "Plot No.1 and 2 Asaf Ali Road near Police Bhawan",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 290,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 75,
+    "reportedLastNight": true
+  },
+  {
+    "code": "177",
+    "name": "Priyadarshnay Colony Yamuna Bazar",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 60,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "178",
+    "name": "Community center Parda Bagh (IInd Floor)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 160,
+    "lat": 28.64,
+    "lng": 77.24,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "179",
+    "name": "Rohini Avantika Sector 1 Ground Floor",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.702,
+    "lng": 77.1,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 32,
+    "reportedLastNight": true
+  },
+  {
+    "code": "180",
+    "name": "BVK Raghubir Nagar (F Block Ext. Khayala near G.G.S. Hospital)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 70,
+    "lat": 28.652,
+    "lng": 77.095,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "181",
+    "name": "A- Block JJR Colony Sultanpuri",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 120,
+    "lat": 28.703,
+    "lng": 77.065,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 63,
+    "reportedLastNight": true
+  },
+  {
+    "code": "182",
+    "name": "Community Hall at A, B & C Block Mangolpuri",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.695,
+    "lng": 77.085,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 33,
+    "reportedLastNight": true
+  },
+  {
+    "code": "183",
+    "name": "Community Hall at P-1 Block Sultanpuri",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 25,
+    "lat": 28.703,
+    "lng": 77.065,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 25,
+    "reportedLastNight": true
+  },
+  {
+    "code": "191",
+    "name": "Kabir Basti near Subzi Mandi Police Station (Women)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "women"
+    ],
+    "capacity": 100,
+    "lat": 28.678,
+    "lng": 77.206,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "192",
+    "name": "IFC, Pocket C, Ghazipur",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 160,
+    "lat": 28.625,
+    "lng": 77.32,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 40,
+    "reportedLastNight": true
+  },
+  {
+    "code": "193",
+    "name": "Sector-22 Rohini Ground Floor",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.721,
+    "lng": 77.058,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 28,
+    "reportedLastNight": true
+  },
+  {
+    "code": "194",
+    "name": "Dwarka, Sector-3, Phase-III, Second Floor",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 150,
+    "lat": 28.605,
+    "lng": 77.047,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 42,
+    "reportedLastNight": true
+  },
+  {
+    "code": "195",
+    "name": "Dwarka, Sector-3, Phase-III, Third Floor (Family)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "family"
+    ],
+    "capacity": 150,
+    "lat": 28.605,
+    "lng": 77.047,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 33,
+    "reportedLastNight": true
+  },
+  {
+    "code": "196",
+    "name": "Geeta Colony, Ground Floor",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 104,
+    "lat": 28.653,
+    "lng": 77.27,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 42,
+    "reportedLastNight": true
+  },
+  {
+    "code": "197",
+    "name": "Geeta Colony, Third Floor (Family)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "family"
+    ],
+    "capacity": 104,
+    "lat": 28.653,
+    "lng": 77.27,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 26,
+    "reportedLastNight": true
+  },
+  {
+    "code": "198",
+    "name": "Nizamuddin Basti near Hazrat Nizamuddin Dargah (G.F.)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 123,
+    "lat": 28.591,
+    "lng": 77.242,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "019",
+    "name": "Nand Nagari",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 120,
+    "lat": 28.696,
+    "lng": 77.304,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "080",
+    "name": "GTB chowk Near GTB Hospital",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 50,
+    "lat": 28.685,
+    "lng": 77.309,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "081",
+    "name": "Majnu ka Tilla",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.7,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 9,
+    "reportedLastNight": true
+  },
+  {
+    "code": "083",
+    "name": "At Himmat Garh, Ram Leela Ground.",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "084",
+    "name": "Bangla Sahib for Male",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "085",
+    "name": "Bangla Sahib-1",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "086",
+    "name": "Lodhi Road near Indian Social Institute",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.589,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 16,
+    "reportedLastNight": true
+  },
+  {
+    "code": "088",
+    "name": "Nehru Place, Opposite MTNL exchange",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.55,
+    "lng": 77.252,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "090",
+    "name": "District Centre, Behind Hilton Hotel, Janak puri",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.629,
+    "lng": 77.079,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "091",
+    "name": "Safdarjung Near Safdarjang Airport Flyover",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 35,
+    "reportedLastNight": true
+  },
+  {
+    "code": "092",
+    "name": "Sabzi Mandi Tilak Nagar TNS 1",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.637,
+    "lng": 77.097,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "093",
+    "name": "Hari Nagar, Beri Wala Bagh",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.625,
+    "lng": 77.111,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 16,
+    "reportedLastNight": true
+  },
+  {
+    "code": "094",
+    "name": "Munirka near Masjid Sec.- 4, R. K. Puram (Ladies)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "women"
+    ],
+    "capacity": 50,
+    "lat": 28.557,
+    "lng": 77.174,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "095",
+    "name": "Shakarpur (Laxmi Nagar) Near Railway flyover, Akshardham",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.63,
+    "lng": 77.279,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "096",
+    "name": "Mansarover Park-1, Lal Bagh",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.675,
+    "lng": 77.301,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "098",
+    "name": "Yamuna Bazar Old Bridge",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 24,
+    "reportedLastNight": true
+  },
+  {
+    "code": "099",
+    "name": "Jama Masjid-1",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 25,
+    "reportedLastNight": true
+  },
+  {
+    "code": "101",
+    "name": "Jama Masjid (ii) Male",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 32,
+    "reportedLastNight": true
+  },
+  {
+    "code": "104",
+    "name": "Gurudwara Bangla Sahib",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "106",
+    "name": "Hayaat Hotel, R.K. Puram opp. Fire Station",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.569,
+    "lng": 77.185,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 11,
+    "reportedLastNight": true
+  },
+  {
+    "code": "107",
+    "name": "Okhla Modi Mill behind TATA Indicom",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.551,
+    "lng": 77.265,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "108",
+    "name": "Kela Godown, Azadpur opp Fortis hospital Shalimar Bagh",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 50,
+    "lat": 28.707,
+    "lng": 77.181,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "110",
+    "name": "Nilothi Extension near fish market, Near Dwarka",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.656,
+    "lng": 77.056,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "111",
+    "name": "Chilla Goan dist Centre, Hilton Hotel (Mayur Vihar)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.597,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 21,
+    "reportedLastNight": true
+  },
+  {
+    "code": "112",
+    "name": "Nasirpur, Near Dwarka",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.606,
+    "lng": 77.076,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "113",
+    "name": "Jama Masjid ( iii ) Family",
+    "type": "PORTA CABIN",
+    "tags": [
+      "family"
+    ],
+    "capacity": 50,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 25,
+    "reportedLastNight": true
+  },
+  {
+    "code": "114",
+    "name": "Jama Masjid-IV",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 22,
+    "reportedLastNight": true
+  },
+  {
+    "code": "116",
+    "name": "Hanuman Mandir Yamuna Bazar",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "117",
+    "name": "Raza Bazar, Bangla Sahib",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "118",
+    "name": "Nangli Khadar, Near Ramchirtr Manas temple Near Mayur vihar",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "119",
+    "name": "Raja Garden-119",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.655,
+    "lng": 77.125,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "122",
+    "name": "Taimur Nagar, Okhla near Dhobi Ghat",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.575,
+    "lng": 77.266,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 29,
+    "reportedLastNight": true
+  },
+  {
+    "code": "124",
+    "name": "Wajirpur Industrial Area",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.698,
+    "lng": 77.159,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "125",
+    "name": "Mansrover Park-2, Lal Bagh",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.675,
+    "lng": 77.301,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "127",
+    "name": "Kalkaji Mandir",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.55,
+    "lng": 77.259,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "128",
+    "name": "Nehru Place 1, Metro Station",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.55,
+    "lng": 77.252,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 67,
+    "reportedLastNight": true
+  },
+  {
+    "code": "129",
+    "name": "Nehru Place 2, Metro Station",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.55,
+    "lng": 77.252,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "130",
+    "name": "Geeta Colony, Shamsan Ghat",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.653,
+    "lng": 77.27,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 16,
+    "reportedLastNight": true
+  },
+  {
+    "code": "131",
+    "name": "Akshardham Temple near Metro Station",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.618,
+    "lng": 77.278,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 8,
+    "reportedLastNight": true
+  },
+  {
+    "code": "132",
+    "name": "Shastri Park (Red Light)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.668,
+    "lng": 77.25,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "136",
+    "name": "Mori Gate Gole Chakar",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "137",
+    "name": "Raja Garden -II Near Raja Garden Chowk, Opposite City Square Mall.",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.655,
+    "lng": 77.125,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "138",
+    "name": "Kali Mandir, Sector - 3 Rohini for Men",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.704,
+    "lng": 77.112,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 16,
+    "reportedLastNight": true
+  },
+  {
+    "code": "141",
+    "name": "Ram Lila Ground Nand Nagri",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.696,
+    "lng": 77.304,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "142",
+    "name": "Opp. Mayur Vihar metro station yamuna khadar",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.597,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 37,
+    "reportedLastNight": true
+  },
+  {
+    "code": "143",
+    "name": "Sector-12, Dwarka",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.592,
+    "lng": 77.041,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "144",
+    "name": "Madipur Sajjan Park",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.676,
+    "lng": 77.122,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "145",
+    "name": "Ganesh Nagar near Mother Dairy, Laxmi Nagar",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.63,
+    "lng": 77.279,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "146",
+    "name": "Panchsheel Garden Shahdra",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "150",
+    "name": "Nangli Chilla Khadar Village, Near Mayur Vihar",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.597,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 22,
+    "reportedLastNight": true
+  },
+  {
+    "code": "160",
+    "name": "Jama Masjid",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 16,
+    "reportedLastNight": true
+  },
+  {
+    "code": "161",
+    "name": "Mori Gate Terminal - 1",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "175",
+    "name": "Sabzi Mandi Tilak Nagar TNS-2",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.637,
+    "lng": 77.097,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "201",
+    "name": "Shastri Park (Theka) Near Wine Soap",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.668,
+    "lng": 77.25,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "202",
+    "name": "Pushta Usmanpur Opp. Jag Pravesh Hospital (Women)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "women",
+      "hospital_adjacent"
+    ],
+    "capacity": 50,
+    "lat": 28.686,
+    "lng": 77.256,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "203",
+    "name": "Pusta Usmanpur near DDA Park.",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.686,
+    "lng": 77.256,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "204",
+    "name": "Chand Cinema Kalyanvas",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.612,
+    "lng": 77.305,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "205",
+    "name": "Near DLF corner road no - 70 new seemapuri",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "206",
+    "name": "Kali Mandir, Sec-3, Rohini",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.704,
+    "lng": 77.112,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "207",
+    "name": "At New Delhi Railway Station near LNJP.",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.643,
+    "lng": 77.219,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "209",
+    "name": "Jama Masjid-5",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 21,
+    "reportedLastNight": true
+  },
+  {
+    "code": "210",
+    "name": "Mori Gate Terminal - 2",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "211",
+    "name": "Porta Cabin Idgah Telephone Exchange",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.646,
+    "lng": 77.214,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "212",
+    "name": "Near MAX Hospital Badli Mor",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 50,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": 9,
+    "reportedLastNight": true
+  },
+  {
+    "code": "213",
+    "name": "Badarpur Border Near Toll Plaza",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.493,
+    "lng": 77.303,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "214",
+    "name": "Anand Vihar -1 (Male)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.646,
+    "lng": 77.315,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "215",
+    "name": "Yamuna Bajar Near Hanuman Mandir",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "218",
+    "name": "Near Sai Baba Mandir Lodhi road",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.589,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "220",
+    "name": "Munirka near Masjid Sec.- 4, R. K. Puram (Men)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.557,
+    "lng": 77.174,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "221",
+    "name": "At Ram Lila Ground ( Himmat Garh).",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "222",
+    "name": "Sabzi Mandi Tilak Nagar TNS-3",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.637,
+    "lng": 77.097,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "223",
+    "name": "Near Britainia Chowk",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.683,
+    "lng": 77.155,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "224",
+    "name": "Uttam Nagar East",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.625,
+    "lng": 77.065,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "225",
+    "name": "Pusta Ushmanpur opp. Jag Pravesh Hospital",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 50,
+    "lat": 28.686,
+    "lng": 77.256,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "226",
+    "name": "Near Britainia Chowk",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.683,
+    "lng": 77.155,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 53,
+    "reportedLastNight": true
+  },
+  {
+    "code": "228",
+    "name": "Behind Hanuman Mandir",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "229",
+    "name": "Sector-10, Dwarka",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.581,
+    "lng": 77.057,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "230",
+    "name": "Dhouli Piao, Vikaspuri",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.629,
+    "lng": 77.079,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "233",
+    "name": "Bangla Sahib Gurudwara Site-5",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "234",
+    "name": "Bangla Sahib Gurudwara Site-6",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "236",
+    "name": "Sarai Kale Khan Near Bus Terminal Pota Cabin No. 2 (Parking Side)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 180,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 104,
+    "reportedLastNight": true
+  },
+  {
+    "code": "237",
+    "name": "Leprosy colony Siriniwaspuri (3 Nos Cabins)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.575,
+    "lng": 77.266,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 3,
+    "reportedLastNight": true
+  },
+  {
+    "code": "238",
+    "name": "Opp. Chattarpur Mandir (4 Nos Cabins)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.504,
+    "lng": 77.175,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 16,
+    "reportedLastNight": true
+  },
+  {
+    "code": "242",
+    "name": "Anand Vihar -2 (Female)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "women"
+    ],
+    "capacity": 50,
+    "lat": 28.646,
+    "lng": 77.315,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "243",
+    "name": "Geeta Ghat-1 Yamuna Bank Near Monestory Ring Road",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 210,
+    "lat": 28.7,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "244",
+    "name": "Geeta Ghat-2 Yamuna Bank Near Monestory Ring Road",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 210,
+    "lat": 28.7,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "245",
+    "name": "Munirka (Family)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "family"
+    ],
+    "capacity": 50,
+    "lat": 28.557,
+    "lng": 77.174,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 21,
+    "reportedLastNight": true
+  },
+  {
+    "code": "246",
+    "name": "Jasola Opposite Church",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.539,
+    "lng": 77.291,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 29,
+    "reportedLastNight": true
+  },
+  {
+    "code": "248",
+    "name": "Sabzi Mandi Tilak Nagar TNS-4",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.637,
+    "lng": 77.097,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 35,
+    "reportedLastNight": true
+  },
+  {
+    "code": "249",
+    "name": "Sarai Kale Khan in Parking, Double Storey at Ground Floor (Recovery Shelter)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "250",
+    "name": "Sarai Kale Khan in Parking",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 150,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 60,
+    "reportedLastNight": true
+  },
+  {
+    "code": "251",
+    "name": "Sarai Kale Khan in Parking, Double Storey at 1st Floor",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 35,
+    "reportedLastNight": true
+  },
+  {
+    "code": "252",
+    "name": "Porta Cabin-1, Dangal Maidan Parking near Town Hall Chandni Chowk.",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 23,
+    "reportedLastNight": true
+  },
+  {
+    "code": "253",
+    "name": "Porta Cabin-2, Dangal Maidan Parking near Town Hall Chandni Chowk.",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 130,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 24,
+    "reportedLastNight": true
+  },
+  {
+    "code": "254",
+    "name": "Sarai Kale Khan in Parking (Family)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "family"
+    ],
+    "capacity": 50,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 47,
+    "reportedLastNight": true
+  },
+  {
+    "code": "255",
+    "name": "Sarai Kale Khan in Parking (Family)",
+    "type": "PORTA CABIN",
+    "tags": [
+      "family"
+    ],
+    "capacity": 100,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 70,
+    "reportedLastNight": true
+  },
+  {
+    "code": "258",
+    "name": "Sector 9, Dwarka",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.581,
+    "lng": 77.057,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "259",
+    "name": "Nangloi Railway Station, Nangloi Phase-II",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.684,
+    "lng": 77.057,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "701",
+    "name": "Dwarka Sector-3 Phase-III Ground Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 150,
+    "lat": 28.605,
+    "lng": 77.047,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 43,
+    "reportedLastNight": true
+  },
+  {
+    "code": "702",
+    "name": "Dwarka Sector-3 Phase-III First Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 150,
+    "lat": 28.605,
+    "lng": 77.047,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 41,
+    "reportedLastNight": true
+  },
+  {
+    "code": "703",
+    "name": "Geeta Colony First Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 104,
+    "lat": 28.653,
+    "lng": 77.27,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 37,
+    "reportedLastNight": true
+  },
+  {
+    "code": "704",
+    "name": "Geeta Colony Second Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 104,
+    "lat": 28.653,
+    "lng": 77.27,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 40,
+    "reportedLastNight": true
+  },
+  {
+    "code": "730",
+    "name": "Rohini Avantika Sector 1 First Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.702,
+    "lng": 77.1,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 34,
+    "reportedLastNight": true
+  },
+  {
+    "code": "731",
+    "name": "Rohini Avantika Sector 1 Second Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.702,
+    "lng": 77.1,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 26,
+    "reportedLastNight": true
+  },
+  {
+    "code": "732",
+    "name": "Rohini Avantika Sector 1 Third Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.702,
+    "lng": 77.1,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 21,
+    "reportedLastNight": true
+  },
+  {
+    "code": "733",
+    "name": "Sector-22 Rohini First Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.721,
+    "lng": 77.058,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 25,
+    "reportedLastNight": true
+  },
+  {
+    "code": "734",
+    "name": "Sector-22 Rohini Second Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.721,
+    "lng": 77.058,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "735",
+    "name": "Sector-22 Rohini Third Floor",
+    "type": "SPECIAL DRIVE",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.721,
+    "lng": 77.058,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "626",
+    "name": "Haj Manzil, Asaf Ali Road (Basement & Ground Floor).",
+    "type": "TEMPORARY BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 230,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "628",
+    "name": "Community Hall at Parda Bagh (Ground Floor).",
+    "type": "TEMPORARY BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 30,
+    "lat": 28.64,
+    "lng": 77.24,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "629",
+    "name": "Community Hall at 759/Ward-I, Chabi Ganj (1st & 2nd Floor).",
+    "type": "TEMPORARY BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.666,
+    "lng": 77.229,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 27,
+    "reportedLastNight": true
+  },
+  {
+    "code": "630",
+    "name": "CFC at Phool Mandi (1st & 2nd Floor).",
+    "type": "TEMPORARY BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "756",
+    "name": "Aruna colony Majnu ka Tilla First Floor",
+    "type": "TEMPORARY BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.7,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "757",
+    "name": "A-Block Motia Khan First Floor",
+    "type": "TEMPORARY BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 30,
+    "lat": 28.65,
+    "lng": 77.204,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "758",
+    "name": "Sarai Basti Ground Floor",
+    "type": "TEMPORARY BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 40,
+    "lat": 28.681,
+    "lng": 77.171,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "501",
+    "name": "AIIMS near Footover Bridge Gate No.3, Opposite Side",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 26,
+    "reportedLastNight": true
+  },
+  {
+    "code": "502",
+    "name": "Sarai Kale Khan Parking Side near NS 662 - 1",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "505",
+    "name": "Raja Garden under flyover 1",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.655,
+    "lng": 77.125,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 9,
+    "reportedLastNight": true
+  },
+  {
+    "code": "507",
+    "name": "Nehru Place DDA Park near Flyover",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.55,
+    "lng": 77.252,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "509",
+    "name": "Okhla Mandi-1 opposite Modi Flour Mill",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.551,
+    "lng": 77.265,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "520",
+    "name": "Deepali Chowk Rohini",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.704,
+    "lng": 77.112,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "536",
+    "name": "AIIMS Behind Hanger",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "539",
+    "name": "Nizamuddin near Flyover Tikona Park-1",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.59,
+    "lng": 77.251,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "540",
+    "name": "Jama Masjid Meena Bazar 1",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "544",
+    "name": "Britannia Chowk near NS 223",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 10,
+    "lat": 28.683,
+    "lng": 77.155,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 9,
+    "reportedLastNight": true
+  },
+  {
+    "code": "546",
+    "name": "Bangla Sahib Gurudwara 1",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "547",
+    "name": "Bangla Sahib Gurudwara 2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "550",
+    "name": "AIIMS near Footover Bridge, Gate No.3 (Opposite Side)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 22,
+    "reportedLastNight": true
+  },
+  {
+    "code": "555",
+    "name": "Old Yamuna Bridge (Iron Brigde) behind NS 98",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "557",
+    "name": "Nizamuddin near Flyover Tikona Park-2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.59,
+    "lng": 77.251,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "564",
+    "name": "GTB Hospital-1",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.685,
+    "lng": 77.309,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 8,
+    "reportedLastNight": true
+  },
+  {
+    "code": "571",
+    "name": "Bangla Sahib Gurudwara 7",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "574",
+    "name": "AIIMS near Metro Station Gate No.2",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "575",
+    "name": "AIIMS Gate No.4 - 1",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 24,
+    "reportedLastNight": true
+  },
+  {
+    "code": "576",
+    "name": "Jama Masjid Meena Bazar 2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "579",
+    "name": "AIIMS near Metro Station Gate No.4",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 24,
+    "reportedLastNight": true
+  },
+  {
+    "code": "581",
+    "name": "Lal Bahadur Shastri Hospital, Khichripur",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.618,
+    "lng": 77.309,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "582",
+    "name": "Sarai Kale Khan (Parking Side)-1 near NS 662 - 2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "584",
+    "name": "AIIMS Metro Gate No.2",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 30,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "588",
+    "name": "GTB Hospital-2",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.685,
+    "lng": 77.309,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 7,
+    "reportedLastNight": true
+  },
+  {
+    "code": "591",
+    "name": "Welcome-1 near Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.672,
+    "lng": 77.278,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 4,
+    "reportedLastNight": true
+  },
+  {
+    "code": "600",
+    "name": "AIIMS near Footover Bridge, Gate No. 3",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "601",
+    "name": "AIIMS near Footover Bridge, Gate No.3",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "605",
+    "name": "Bangla Sahib Gurudwara 8",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "608",
+    "name": "AIIMS Safdarjung Road Side outside Raj Griha Vishram Sadan, Gate No. 5",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "609",
+    "name": "Asif Ali Road Plot No.1 & 2 Police Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 30,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "614",
+    "name": "Sant Nagar near Red Light",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "616",
+    "name": "Lalita Park near Flyover DM Office East Pusta Road Geeta Colony",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.63,
+    "lng": 77.279,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "618",
+    "name": "Delhi Police Apartment Noida Link Road",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "619",
+    "name": "AIIMS near Gate No.3",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "620",
+    "name": "AIIMS near Gate No.3",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "621",
+    "name": "AIIMS near HANGER (Behind Hanger)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "622",
+    "name": "AIIMS near Footover Bridge Gate No.3",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "635",
+    "name": "Munirka Near R.K. Puram SEC.3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.557,
+    "lng": 77.174,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "637",
+    "name": "LNJP Hospital",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.638,
+    "lng": 77.238,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "638",
+    "name": "Noida Link Road Mayur Vihar Phase-I",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.597,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "639",
+    "name": "IIT Flyover East",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.546,
+    "lng": 77.197,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "640",
+    "name": "Geeta Colony, Shamshan Ghat",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.653,
+    "lng": 77.27,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "641",
+    "name": "Ganesh Nagar",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 10,
+    "lat": 28.63,
+    "lng": 77.279,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 8,
+    "reportedLastNight": true
+  },
+  {
+    "code": "642",
+    "name": "Chand Cinema",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.612,
+    "lng": 77.305,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "644",
+    "name": "Avantika Rohini",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 10,
+    "lat": 28.702,
+    "lng": 77.1,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "650",
+    "name": "Parda Bagh",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.64,
+    "lng": 77.24,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "652",
+    "name": "Kali Mandir Sector-3 Rohini.",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.704,
+    "lng": 77.112,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "653",
+    "name": "Kali Mandir Sector-3 Rohini.",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.704,
+    "lng": 77.112,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "655",
+    "name": "D-4 Sultanpuri BVK Courtyard NS-72",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.703,
+    "lng": 77.065,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "656",
+    "name": "Ramleela Maidan Jalebi Chowk Sultanpuri Mazra.",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.703,
+    "lng": 77.065,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "657",
+    "name": "A Block Sultanpuri Courtyard NS 181",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.703,
+    "lng": 77.065,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "661",
+    "name": "Nizamuddin near Flyover Tikona Park-3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.59,
+    "lng": 77.251,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "662",
+    "name": "Sarai Kale Khan Parking Side Hanger.",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 60,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "664",
+    "name": "Raja Garden under flyover 2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.655,
+    "lng": 77.125,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "667",
+    "name": "Bangla Sahib Gurudwara 3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "668",
+    "name": "Bangla Sahib Gurudwara 4",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "669",
+    "name": "Nizamuddin near Flyover Tikona Park-4",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.59,
+    "lng": 77.251,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "671",
+    "name": "Chatterpur NS 238",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.504,
+    "lng": 77.175,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 4,
+    "reportedLastNight": true
+  },
+  {
+    "code": "672",
+    "name": "Kalkaji Mandir 1",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 40,
+    "lat": 28.55,
+    "lng": 77.259,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "673",
+    "name": "Kalkaji Mandir 2 near Kalkaji Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.55,
+    "lng": 77.259,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 9,
+    "reportedLastNight": true
+  },
+  {
+    "code": "674",
+    "name": "Modi Floor Mill-1 near T.C.S under flyover Mathura Road",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.551,
+    "lng": 77.265,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "675",
+    "name": "Okhla Mandi-2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.551,
+    "lng": 77.265,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "676",
+    "name": "Lodhi Road-1 Footover Bridge Sai Baba Temple",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.589,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "679",
+    "name": "Mori Gate Terminal Khoa Mandi near NS 210",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 11,
+    "reportedLastNight": true
+  },
+  {
+    "code": "681",
+    "name": "Asaf Ali Road Opposite Delhi Stock Exchange",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.644,
+    "lng": 77.225,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "685",
+    "name": "Jama Masjid, Meena Bazar (Hanger)",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 60,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "687",
+    "name": "A B & C Block Mangolpuri",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.695,
+    "lng": 77.085,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "691",
+    "name": "Anand Vihar, ISBT",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.646,
+    "lng": 77.315,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "693",
+    "name": "Delhi Gate 1 Asaf Ali Road (Stock Exchange)",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.64,
+    "lng": 77.24,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "695",
+    "name": "Bangla Sahib Gurudwara 5",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "696",
+    "name": "Bangla Sahib Gurudwara 6",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "697",
+    "name": "Sant Nagar",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "698",
+    "name": "Nehru Place DDA Park",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.55,
+    "lng": 77.252,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 8,
+    "reportedLastNight": true
+  },
+  {
+    "code": "705",
+    "name": "Bikaji Kama Place Opposite Hayat Hotel",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.185,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "706",
+    "name": "R. K. Puram Near Hayat Hotel",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.185,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "707",
+    "name": "Old Yamuna Bridge 2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 22,
+    "reportedLastNight": true
+  },
+  {
+    "code": "708",
+    "name": "Pandav Nagar",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.63,
+    "lng": 77.279,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "709",
+    "name": "Badarpur near Girl School (NTPC)",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.493,
+    "lng": 77.303,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "710",
+    "name": "IHBAS Mental Hospital-1 near GTB Hospital",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.685,
+    "lng": 77.309,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 6,
+    "reportedLastNight": true
+  },
+  {
+    "code": "711",
+    "name": "Mayur Vihar Phase-I near Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.597,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "712",
+    "name": "R.K. Puram Sector 12 near Vasant Vihar",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.185,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "713",
+    "name": "Old Yamuna Bridge 3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 21,
+    "reportedLastNight": true
+  },
+  {
+    "code": "714",
+    "name": "Old Yamuna Bridge 4",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "717",
+    "name": "Holiday Inn Hotel Mayur Vihar",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.597,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "722",
+    "name": "Badarpur MCD Toll Plaza near NS 213",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.493,
+    "lng": 77.303,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "727",
+    "name": "R.K. Puram Sector 12 near Auxilium Convent School",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.185,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "728",
+    "name": "Lodhi Road-2 near Bus Stop Sai Baba Temple",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.589,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "736",
+    "name": "Kalkaji Mandir 3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.55,
+    "lng": 77.259,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "739",
+    "name": "Modi Floor Mill-2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.551,
+    "lng": 77.265,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "740",
+    "name": "Okhla Mandi-3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.551,
+    "lng": 77.265,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "741",
+    "name": "AIIMS near Yusuf Sarai",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "742",
+    "name": "Lodhi Road-3 near Sai Baba Mandir",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.589,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "743",
+    "name": "Nizamuddin near Flyover Tikona Park-5",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.59,
+    "lng": 77.251,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "744",
+    "name": "Welcome-4",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.672,
+    "lng": 77.278,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 5,
+    "reportedLastNight": true
+  },
+  {
+    "code": "745",
+    "name": "Chacha Nehru Hospital near Geeta Colony Flyover",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.653,
+    "lng": 77.27,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 16,
+    "reportedLastNight": true
+  },
+  {
+    "code": "746",
+    "name": "Chacha Nehru Hospital near Petrol Pump",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.653,
+    "lng": 77.27,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "747",
+    "name": "Under DND Flyover Mayur Vihar",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.597,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "748",
+    "name": "IHBAS Mental Hospital-2 near GTB Hospital",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.685,
+    "lng": 77.309,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "752",
+    "name": "B Block Mangolpuri",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.695,
+    "lng": 77.085,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "754",
+    "name": "Keshav Puram near Britannia Chowk",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.683,
+    "lng": 77.155,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "755",
+    "name": "Britannia Chowk near NS 226",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.683,
+    "lng": 77.155,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "759",
+    "name": "Welcome-5",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.672,
+    "lng": 77.278,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 3,
+    "reportedLastNight": true
+  },
+  {
+    "code": "761",
+    "name": "Gulabi Bagh 1 near Pratap Nagar Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.666,
+    "lng": 77.197,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "762",
+    "name": "Gulabi Bagh 2 near Pratap Nagar Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.666,
+    "lng": 77.197,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "764",
+    "name": "Rohini Sector 5 near Rithala Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.704,
+    "lng": 77.112,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "765",
+    "name": "Rohini Sector 22 near Amar Vihar Thana",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.721,
+    "lng": 77.058,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "771",
+    "name": "Lodhi Road-4 near Sai Baba Mandir",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 10,
+    "lat": 28.589,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "773",
+    "name": "AIIMS Gate No.3",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "774",
+    "name": "GTB Hospital-3",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.685,
+    "lng": 77.309,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 6,
+    "reportedLastNight": true
+  },
+  {
+    "code": "775",
+    "name": "IHBAS Mental Hospital-3 near GTB Hospital",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.685,
+    "lng": 77.309,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 8,
+    "reportedLastNight": true
+  },
+  {
+    "code": "776",
+    "name": "Welcome-2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.672,
+    "lng": 77.278,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 2,
+    "reportedLastNight": true
+  },
+  {
+    "code": "777",
+    "name": "Welcome-3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.672,
+    "lng": 77.278,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 3,
+    "reportedLastNight": true
+  },
+  {
+    "code": "778",
+    "name": "Shivaji Park-1 Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.676,
+    "lng": 77.122,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "779",
+    "name": "Shivaji Park-2 near Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.676,
+    "lng": 77.122,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 16,
+    "reportedLastNight": true
+  },
+  {
+    "code": "780",
+    "name": "Madipur-2 near Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.676,
+    "lng": 77.122,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "781",
+    "name": "Madipur-3 near Metro Station",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.676,
+    "lng": 77.122,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "783",
+    "name": "Sarai Kale Khan Parking Side - 3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.589,
+    "lng": 77.258,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "784",
+    "name": "AIIMS Gate No.4 - 2",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "785",
+    "name": "Old Hanuman Mandir-1",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "786",
+    "name": "Old Hanuman Mandir-2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "787",
+    "name": "Old Hanuman Mandir-3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "788",
+    "name": "GB Pant Hospital-1 near Gate No.9",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.638,
+    "lng": 77.238,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "789",
+    "name": "GB Pant Hospital-2 near Gate No.9",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.638,
+    "lng": 77.238,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "790",
+    "name": "GB Pant Hospital-3 near Gate No.9",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.638,
+    "lng": 77.238,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "791",
+    "name": "GB Pant Hospital-4 near Gate No.9",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.638,
+    "lng": 77.238,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "792",
+    "name": "AIIMS Gate No.9 Opposite Safdarjung Hospital sports injury centre-10",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "793",
+    "name": "Safdarjung Hospital Opposite Gate No.9 sports injury centre-1",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "794",
+    "name": "Safdarjung Hospital Opposite Gate No.9 sports injury centre-2",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "795",
+    "name": "Safdarjung Hospital Opposite Gate No.9 sports injury centre-3",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 27,
+    "reportedLastNight": true
+  },
+  {
+    "code": "796",
+    "name": "Safdarjung Hospital Opposite Gate No.9 sports injury centre-4",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "797",
+    "name": "Safdarjung Hospital Opposite Gate No.9 sports injury centre-5",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "798",
+    "name": "Safdarjung Hospital Opposite Gate No.9 sports injury centre-6",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "799",
+    "name": "Safdarjung Hospital Opposite Gate No.9 sports injury centre-7",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "800",
+    "name": "Safdarjung Hospital Opposite Gate No.9 sports injury centre-8",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "812",
+    "name": "Safdarjung Hospital Opposite Gate No.9 sports injury centre-9",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "813",
+    "name": "RML Hospital near Gate No.6 (Tent-1)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.202,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "814",
+    "name": "RML Hospital near Gate No.6 (Tent-2)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.202,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "815",
+    "name": "RML Hospital near Gate No.6 (Tent-3)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.202,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "816",
+    "name": "RML Hospital near Gate No.6 (Tent-4)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.202,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "817",
+    "name": "RML Hospital near Gate No.6 (Tent-5)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.202,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "818",
+    "name": "RML Hospital near Gate No.6 (Tent-6)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.202,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "819",
+    "name": "Lady Hardinge Hospital near Gate No.1 (Tent-1)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "820",
+    "name": "Lady Hardinge Hospital near Gate No.1 (Tent-2)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "821",
+    "name": "Lady Hardinge Hospital near Gate No.1 (Tent-3)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "822",
+    "name": "Lady Hardinge Hospital near Gate No.1 (Tent-4)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "823",
+    "name": "Lady Hardinge Hospital near Gate No.1 (Tent-5)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "824",
+    "name": "Lady Hardinge Hospital near Gate No.1 (Tent-6)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "825",
+    "name": "Lady Hardinge Hospital near Gate No.1 (Tent-7)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "826",
+    "name": "Lady Hardinge Hospital near Gate No.1 (Tent-8)",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "827",
+    "name": "Raja Garden under flyover 3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.655,
+    "lng": 77.125,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 15,
+    "reportedLastNight": true
+  },
+  {
+    "code": "828",
+    "name": "Nehru Place near Bus Stand-1",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.55,
+    "lng": 77.252,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "829",
+    "name": "Nehru Place near Bus Stand-2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.55,
+    "lng": 77.252,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "830",
+    "name": "Nehru Place near Bus Stand-3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 10,
+    "lat": 28.55,
+    "lng": 77.252,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "831",
+    "name": "Subway at AIIMS Safdarjung",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 0,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 206,
+    "reportedLastNight": true
+  },
+  {
+    "code": "845",
+    "name": "Safdarjung Sports Injury Centre-11",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 6,
+    "reportedLastNight": true
+  },
+  {
+    "code": "846",
+    "name": "Safdarjung Sports Injury Centre-12",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "847",
+    "name": "Safdarjung Sports Injury Centre-13",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "848",
+    "name": "Safdarjung Sports Injury Centre-14",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "849",
+    "name": "Safdarjung Sports Injury Centre-15",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "850",
+    "name": "Safdarjung Sports Injury Centre-16",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "851",
+    "name": "AIIMS Gate No. 4 - 5",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 24,
+    "reportedLastNight": true
+  },
+  {
+    "code": "852",
+    "name": "AIIMS Gate No. 4 - 6",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 17,
+    "reportedLastNight": true
+  },
+  {
+    "code": "853",
+    "name": "AIIMS Gate No. 4 - 7",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 23,
+    "reportedLastNight": true
+  },
+  {
+    "code": "854",
+    "name": "AIIMS Gate No. 4 - 8",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "855",
+    "name": "AIIMS Gate No. 4 - 9",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 19,
+    "reportedLastNight": true
+  },
+  {
+    "code": "856",
+    "name": "AIIMS Gate No. 4 - 10",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.569,
+    "lng": 77.209,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 23,
+    "reportedLastNight": true
+  },
+  {
+    "code": "857",
+    "name": "Welcome - 6",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.672,
+    "lng": 77.278,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "858",
+    "name": "RML Hospital - 7",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.202,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "859",
+    "name": "RML Hospital - 8",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.202,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "860",
+    "name": "RML Hospital - 9",
+    "type": "TENT",
+    "tags": [
+      "general",
+      "hospital_adjacent"
+    ],
+    "capacity": 20,
+    "lat": 28.626,
+    "lng": 77.202,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "861",
+    "name": "Lady Hardinge - 9",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "862",
+    "name": "Lady Hardinge - 10",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.635,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "832",
+    "name": "Kidwai Nagar Community Hall NDMC",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 30,
+    "lat": 28.573,
+    "lng": 77.211,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "833",
+    "name": "Laxmi Bai Nagar Community Hall NDMC",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.573,
+    "lng": 77.211,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "834",
+    "name": "Moti Bagh Community Hall NDMC",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 80,
+    "lat": 28.58,
+    "lng": 77.167,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "835",
+    "name": "Mandir Marg Community Hall NDMC",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 30,
+    "lat": 28.641,
+    "lng": 77.199,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "836",
+    "name": "Kaka Nagar Community Hall NDMC",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.605,
+    "lng": 77.236,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "837",
+    "name": "Bapu Dham Community Hall NDMC",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.596,
+    "lng": 77.178,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "838",
+    "name": "Khan Market Community Hall NDMC",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 46,
+    "lat": 28.601,
+    "lng": 77.226,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "839",
+    "name": "Lodhi Road Community Hall NDMC",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 55,
+    "lat": 28.589,
+    "lng": 77.228,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "840",
+    "name": "Green Park Community Hall MCD",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.558,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "841",
+    "name": "Primary Co. Ed School Green Park School MCD",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 25,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "842",
+    "name": "Primary Co. Ed School Arjun Nagar School MCD",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 35,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "843",
+    "name": "Primary Co. Ed School Gautam Nagar School MCD",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 40,
+    "lat": null,
+    "lng": null,
+    "geocodeConfidence": null,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "844",
+    "name": "Primary Co. Ed School Humayunpur School MCD",
+    "type": "Summer Shelters",
+    "tags": [
+      "general"
+    ],
+    "capacity": 25,
+    "lat": 28.562,
+    "lng": 77.194,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  }
+]
