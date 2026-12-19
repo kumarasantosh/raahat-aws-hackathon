@@ -1,0 +1,11 @@
+**
+!requirements.txt
+!engine.py
+!contracts/
+!planner/
+!backend/
+!data/
+!simulator/
+!ingest/
+**/__pycache__/
+**/.env*
