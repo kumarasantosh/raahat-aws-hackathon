@@ -3,7 +3,7 @@
 import csv
 import os
 import re
-from datetime import UTC, datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -37,12 +37,12 @@ def tags(name):
 
 
 def totals(rows):
-    return dict(
-        locations=len(rows),
-        capacity=sum(s.capacity for s in rows),
-        occupied=sum(s.lastNightOccupancy or 0 for s in rows),
-        reporting=sum(s.reportedLastNight for s in rows),
-    )
+    return {
+        "locations": len(rows),
+        "capacity": sum(s.capacity for s in rows),
+        "occupied": sum(s.lastNightOccupancy or 0 for s in rows),
+        "reporting": sum(s.reportedLastNight for s in rows),
+    }
 
 
 def parse(html, updated=None):
