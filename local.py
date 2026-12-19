@@ -1,5 +1,11 @@
-"""Single-machine preview. Keep bound to loopback."""
+"""Single-machine server: local preview, or one EC2 instance behind CloudFront.
 
+Env: RAAHAT_HOST (default 127.0.0.1), PORT (8080), LIVE_WEATHER (1),
+USE_ROUTES (0, Amazon Location matrix), NOVA_PROFILE + NOVA_REGION (Bedrock parse),
+LOCATION_REGION, ALLOWED_ORIGIN.
+"""
+
+import os
 from hashlib import sha256
 from secrets import compare_digest, token_urlsafe
 from threading import Lock
@@ -10,12 +16,14 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
 from backend.api import validate
-from engine import read, snapshot
+from engine import read
+from planner.handler import run
 
 app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"]
+    + [o for o in [os.getenv("ALLOWED_ORIGIN")] if o],
     allow_methods=["GET", "POST"],
     allow_headers=["Authorization", "Content-Type"],
 )
@@ -50,9 +58,29 @@ def state(night, auth):
     return s
 
 
+@app.get("/health")
+def health():
+    return {
+        "ok": True,
+        "bedrock": bool(os.getenv("NOVA_PROFILE")),
+        "routes": os.getenv("USE_ROUTES") == "1",
+    }
+
+
 @app.post("/parse")
-def parse():
-    raise HTTPException(503, "AI unavailable")
+def parse(body: dict, authorization: str = Header("")):
+    state(body.get("nightId", ""), authorization)
+    text = body.get("text")
+    if not isinstance(text, str) or not 1 <= len(text.strip()) <= 1000:
+        raise HTTPException(400, "Invalid report")
+    if not os.getenv("NOVA_PROFILE"):
+        raise HTTPException(503, "AI unavailable, fill fields by hand")
+    try:
+        from backend.parse_report import extract
+
+        return extract(text)
+    except Exception:  # noqa: BLE001 - manual entry must always remain possible
+        raise HTTPException(503, "AI unavailable, fill fields by hand")
 
 
 @app.post("/nights/{night}/{action}")
@@ -78,7 +106,7 @@ def get(night: str, authorization: str = Header("")):
     s = state(night, authorization)
     with s["lock"]:
         if "result" not in s:
-            s["result"] = snapshot(s["seed"], s["minute"], s["events"])
+            s["result"] = run(s["seed"], s["minute"], s["events"])
         return s["result"]
 
 
@@ -86,4 +114,8 @@ if __name__ == "__main__":
     import uvicorn
 
     app.mount("/", StaticFiles(directory="web/out", html=True), name="app")
-    uvicorn.run(app, host="127.0.0.1", port=8080)
+    uvicorn.run(
+        app,
+        host=os.getenv("RAAHAT_HOST", "127.0.0.1"),
+        port=int(os.getenv("PORT", "8080")),
+    )

@@ -6,8 +6,8 @@ Delhi’s shelter board recorded 5,164 occupants on 18 December 2026. Its networ
 
 Raahat replays a night of fictional calls against that public snapshot. It groups probable duplicates, highlights reports requiring emergency escalation, and uses waiting time and exposure to prioritize the remaining queue. An operator can inspect why a van was selected, correct a report or close a full shelter. The planner estimates vacancies from recent history, penalizes uncertainty and routes groups to compatible shelters within the overnight window.
 
-Across 20 seeded simulations, Raahat reached 556 high-risk people before 4 AM. An oldest-first dispatcher reached 521. That 6.7% difference depends on approximate locations, estimated travel and an assumed apparent temperature of 5°C. Field validation is still needed.
+On 20 seeded simulated nights with identical calls, Raahat left 39% fewer people unreached at 4 AM than an oldest-first dispatcher (19.0 vs 31.2 per night), drove 23% fewer van-kilometres and reached 6.7% more high-risk people. These results depend on approximate locations and simulated calls; field validation is still needed.
 
-The AWS design uses API Gateway for commands and updates, Lambda for planning and ingestion, DynamoDB for session state, S3 for snapshots and EventBridge for replanning. Optional Amazon Location adapters supply travel times and geocoding. Bedrock Nova can extract editable fields through Strands. The optimizer makes routing decisions.
+Where AWS fits: Amazon EC2 runs the planner and app, CloudFront serves it over HTTPS, Amazon Location Service provides the road travel-time matrix, and Amazon Bedrock (Nova, through Strands Agents) extracts editable fields from Hinglish report text. The optimizer, not the model, makes every routing decision. A serverless version on API Gateway, Lambda, DynamoDB, S3 and EventBridge is in the repository as the scale-out design.
 
-We built and tested the demo locally using Codex, ECC and UI UX Pro Max. Live AWS deployment remains unverified.
+AI tools used: OpenAI Codex, Claude, ECC (agent harness), UI UX Pro Max (design system) and the apple-design skill (motion, materials, typography).

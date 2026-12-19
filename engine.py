@@ -205,7 +205,13 @@ def snapshot(seed, minute, events, travel=None, temp=5, shelters=None):
         v = next(v for v in vans if v.vanId == route.vanId)
         if route.stops:
             v.status = "enroute"
+    # Independent audit of the plan that will be shown (seats, eligibility,
+    # precedence, bed limits, 4 AM cutoff). Exposed so the UI can display it.
+    from planner import check
+
+    errors = check(p, vans, reports, beds, shelters)
     return dict(
+        audit={"ok": not errors, "errors": errors[:3]},
         plan=p.model_dump(),
         minute=minute,
         seed=seed,

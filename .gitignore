@@ -13,3 +13,6 @@ __pycache__/
 next-env.d.ts
 .ruff_cache/
 web/public/maplibre-*.mjs
+.handoff/
+video/voiceover.m4a
+video/out/

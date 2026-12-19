@@ -1,6 +1,10 @@
 # Raahat · Delhi winter night rescue
 
-Raahat matches simulated calls to rescue vans and suitable night shelters. Open the [local demo](http://127.0.0.1:8080/) after starting the app. There is no hosted deployment or submission video yet.
+Raahat is a dispatch planner for Delhi's winter night-rescue vans: which van goes to which person, in what order, and to which shelter that can actually take them.
+
+**Live demo:** {{LIVE_URL}} · **Video:** {{VIDEO_URL}}
+
+**Result on 20 simulated nights (same calls for both policies):** Raahat left **39% fewer people in the cold at 4 AM** than oldest-first dispatch (19.0 vs 31.2 per night), drove **23% fewer van-km**, and reached **6.7% more high-risk people**. [Details](bench/results.md).
 
 ![Delhi night rescue landing page](docs/landing.png)
 
@@ -45,7 +49,7 @@ Visit http://127.0.0.1:8080. The loopback server serves the static export and th
 
 Exposure grows with waiting time. Temperature, age, wet clothing, group size and blanket availability affect a heuristic score. Connected reports within 75 metres and 30 minutes merge using maximum group size. CP-SAT assigns compatible estimated beds, then OR-Tools routes pickup and delivery pairs under seat and time limits. Penalties favor high-priority calls. An independent audit checks assignment, capacity, eligibility, precedence and cutoff. [Engineering decisions](docs/decisions.md) discuss tradeoffs.
 
-Across **20 simulated nights**, Raahat reached **556** people classified high risk at intake before 04:00 versus **521** for oldest-first dispatch with a nearest free van. The relative change was **+6.7%**. Mean nightly median report-to-shelter time was 39.25 versus 44.71 minutes. Mean unreached people were 19.0 versus 31.2. Mean estimated van distance was 921 versus 1,195 km. See [results and spread](bench/results.md). This measures two simulated policies, with no estimate of lives saved.
+Across **20 simulated nights**, Raahat left a mean of **19.0** people unreached at 04:00 versus **31.2** for oldest-first dispatch with a nearest free van (**39% fewer**). Mean estimated van distance was 921 versus 1,195 km (**23% fewer**). Mean nightly median report-to-shelter time was 39.25 versus 44.71 minutes. Raahat reached **556** people classified high risk at intake before 04:00 versus **521** (**+6.7%**). See [results and spread](bench/results.md). This measures two simulated policies, with no estimate of lives saved.
 
 The full-night benchmark commits routes in ten-minute batches. The interactive replay uses ten-minute checkpoints with interpolated positions, onboard commitments and fresh projections at the selected minute. An edit updates the projection immediately. Checkpoint history may differ from earlier projected paths. The current queue comparison and the saved full-night results answer different questions. No service-zone preference is applied without verified boundaries.
 
@@ -63,21 +67,24 @@ npm run typecheck --prefix web
 
 The browser check needs the running local server. It updates screenshots. Regenerate sample payloads with `.venv/bin/python -m contracts.fixtures_build`. The parser fixture is an illustrative schema example. Refresh DUSIB only through the rate-limited ingest schedule, at most twice per day.
 
-## AWS deployment design
+## Running on AWS
 
-![AWS simulation architecture](docs/architecture.png)
+![Live AWS architecture](docs/architecture-live.png)
 
-| Service | Role |
+| Service | Role in the live demo |
 |---|---|
-| Amplify Hosting | Build and serve the Next.js static export using amplify.yml |
-| API Gateway | HTTP commands and WebSocket refresh notifications |
-| Lambda and ECR | API, parser, ingest, connection handlers, push and containerized OR-Tools planner |
-| DynamoDB and S3 | Session metadata, compressed plans, connections, shelter records and snapshots |
-| EventBridge and CloudWatch | React to edits, tick active nights, schedule ingest, monitor errors |
-| Amazon Location and Bedrock | Optional geocoding, matrix, maps and structured text extraction |
+| Amazon EC2 | Runs the FastAPI server, the OR-Tools planner and the static Next.js export (`local.py`) |
+| Amazon CloudFront | HTTPS URL in front of the instance |
+| Amazon Bedrock (Nova) via Strands Agents | Turns Hindi, Hinglish or English report text into editable fields. Never sets priority, routes or beds |
+| Amazon Location Service | Road travel-time matrix for vans, calls and candidate shelters (Delhi boundary polygon), cached; approximate travel as labelled fallback |
+| AWS IAM, Amazon CloudWatch | Instance role with least privilege for Bedrock and Location; service logs |
 
-See the [SAM guide](backend/README.md) for environment variables, costs and teardown. Configure NEXT_PUBLIC_MAP_KEY only with a domain-restricted key. The cloud adapters were exercised with mocks. Live AWS permissions, model access, billing and endpoints have not been verified.
+Live weather comes from Open-Meteo (apparent temperature for Delhi), with a labelled 5°C fallback. Step-by-step console guide: [deploy/DEPLOY.md](deploy/DEPLOY.md).
+
+**Serverless scale-out design (in repo, not the live demo).** ![Serverless design](docs/architecture.png)
+
+`template.yaml` defines the same planner on API Gateway (HTTP + WebSocket), Lambda (containerized OR-Tools), DynamoDB, S3 and EventBridge, with Amplify Hosting for the frontend. Its adapters are tested with mocks; see the [SAM guide](backend/README.md).
 
 **Safety and access.** This is a simulation for evaluation. It is not an emergency service or a medical triage tool. No account login, separate signed crew links or role isolation are implemented. A single browser session shares a bearer token across views. Protect the API and add operator identity, audit logs and verified shelter contacts before wider use. Never put real caller data in the demo.
 
-Built with OpenAI Codex, ECC workflows, UI UX Pro Max design tooling and an AI-generated Delhi illustration. MIT license for project code. Third-party data, fonts, map tiles and libraries remain subject to their respective terms.
+Built with OpenAI Codex, Claude, ECC workflows, UI UX Pro Max design tooling, the apple-design skill (emilkowalski). MIT license for project code. Third-party data, fonts, map tiles and libraries remain subject to their respective terms.

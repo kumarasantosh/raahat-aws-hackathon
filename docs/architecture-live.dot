@@ -1,0 +1,15 @@
+digraph RaahatLive {
+ graph[bgcolor="#0b1426" pad=0.42 rankdir=LR nodesep=0.32 ranksep=0.55 fontname="Helvetica" label="RAAHAT    /    Live demo on AWS" labelloc=t labeljust=l fontcolor="#ffb550" fontsize=24]
+ node[shape=box style="rounded,filled" fontname="Helvetica" fillcolor="#182d49" color="#385777" fontcolor="#f2f6ff" margin="0.18,0.13"]
+ edge[color="#8db8dc" arrowsize=0.72]
+ user[label="Control room · van crew\ncaretaker · reporter\n(browser)" fillcolor="#67491f"]
+ cf[label="Amazon CloudFront\nHTTPS"]
+ ec2[label="Amazon EC2\nFastAPI + Next.js export\nCP-SAT beds + OR-Tools routing" fillcolor="#67491f"]
+ iam[label="IAM instance role\nleast privilege"]
+ bed[label="Amazon Bedrock · Nova\nvia Strands Agents\nreport text → fields"]
+ loc[label="Amazon Location Service\nroute matrix (Delhi polygon)"]
+ cw[label="Amazon CloudWatch\nlogs"]
+ dusib[label="DUSIB occupancy snapshot\n383 shelters (public)" fillcolor="#0e5556"]
+ meteo[label="Open-Meteo\nfeels-like temperature" fillcolor="#0e5556"]
+ user->cf->ec2; ec2->{bed loc}; ec2->cw; iam->ec2[style=dashed]; dusib->ec2; meteo->ec2
+}

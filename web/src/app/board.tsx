@@ -1,6 +1,8 @@
 "use client";
 import { useEffect, useState, useRef } from "react";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+// Apple-style default: critically damped spring, no overshoot (apple-design skill)
+const spring = { type: "spring", bounce: 0, duration: 0.35 } as const;
 import {
   Pause,
   Play,
@@ -15,7 +17,9 @@ import {
   Minus,
   ChevronRight,
   MapPin,
+  ChevronDown,
 } from "lucide-react";
+import Segmented from "./segmented";
 import Brand from "./brand";
 import City from "./map";
 import { call, session, load, ws, api, type Session } from "../lib/api";
@@ -25,8 +29,12 @@ import runs from "../../../bench/results.json";
 const fmt = (m: number) =>
   new Date((1320 + m) * 60000).toISOString().slice(11, 16);
 const time = (s: string) => s.slice(11, 16);
-const n = (k: "raahat" | "baseline") =>
-  runs.reduce((a, x) => a + x[k].highRiskReached, 0);
+const total = (
+  k: "raahat" | "baseline",
+  m: "highRiskReached" | "unreachedBefore4am" | "vanKm",
+) => runs.reduce((a, x) => a + x[k][m], 0);
+const n = (k: "raahat" | "baseline") => total(k, "highRiskReached");
+const pct = (a: number, b: number) => Math.round(Math.abs(a / b - 1) * 100);
 function Comparison({ d }: { d: Snapshot }) {
   const [tab, change] = useState(0);
   const result = runs.find((x) => x.seed === d.seed)!;
@@ -57,9 +65,13 @@ function Comparison({ d }: { d: Snapshot }) {
     <section className="compare">
       <div className="bar">
         <h3>Raahat vs baseline</h3>
-        <button onClick={() => change(1 - tab)}>
-          {tab ? "Current" : "Full night"}
-        </button>
+        <Segmented
+          small
+          label="Comparison scope"
+          options={["Now", "Full night"] as const}
+          value={tab ? "Full night" : "Now"}
+          onChange={(v) => change(v === "Now" ? 0 : 1)}
+        />
       </div>
       <p className="muted">
         {tab
@@ -78,16 +90,33 @@ function Comparison({ d }: { d: Snapshot }) {
           {rows.map((row) => (
             <tr key={row[0]}>
               {row.map((v, i) => (
-                <td key={i}>{v}</td>
+                <td key={i}>
+                  {typeof v === "number"
+                    ? v >= 100
+                      ? Math.round(v).toLocaleString("en-IN")
+                      : Number.isInteger(v)
+                        ? v
+                        : v.toFixed(1)
+                    : v}
+                </td>
               ))}
             </tr>
           ))}
         </tbody>
       </table>
       <p className="proof">
-        Across {runs.length} simulated nights, Raahat reached{" "}
-        <b>{((n("raahat") / n("baseline") - 1) * 100).toFixed(1)}% more</b>{" "}
-        high-risk people by 4 AM. Approximate travel · 5°C.
+        Across {runs.length} simulated nights, Raahat left{" "}
+        <b>
+          {pct(
+            total("raahat", "unreachedBefore4am"),
+            total("baseline", "unreachedBefore4am"),
+          )}
+          % fewer people in the cold
+        </b>{" "}
+        at 4 AM, reached {((n("raahat") / n("baseline") - 1) * 100).toFixed(1)}%
+        more high-risk people and drove{" "}
+        {pct(total("raahat", "vanKm"), total("baseline", "vanKm"))}% fewer
+        van-km. Approximate travel · 5°C.
       </p>
     </section>
   );
@@ -183,16 +212,24 @@ function ReportForm({
           />
         </label>
       </div>
-      <div className="flex flex-wrap gap-2 my-3">
-        {(["wet", "noBlanket", "unresponsive"] as const).map((k) => (
+      <div className="switches">
+        {(
+          [
+            ["wet", "Wet clothes"],
+            ["noBlanket", "No blanket"],
+            ["unresponsive", "Unresponsive"],
+          ] as const
+        ).map(([k, name]) => (
           <button
-            className={"outline " + (fields[k] ? "active" : "")}
             type="button"
             key={k}
-            aria-pressed={fields[k]}
+            role="switch"
+            aria-checked={fields[k]}
+            className={k === "unresponsive" ? "danger" : ""}
             onClick={() => edit({ ...fields, [k]: !fields[k] })}
           >
-            {k === "noBlanket" ? "No blanket" : k}
+            <span>{name}</span>
+            <i aria-hidden />
           </button>
         ))}
       </div>
@@ -208,6 +245,16 @@ function ReportForm({
   );
 }
 export default function Board({ mode }: { mode: string }) {
+  const calm = useReducedMotion();
+  // Popovers materialize from their anchor (bottom-right) and leave the same way
+  const pop = calm
+    ? { initial: { opacity: 0 }, animate: { opacity: 1 }, exit: { opacity: 0 } }
+    : {
+        initial: { opacity: 0, scale: 0.94, filter: "blur(6px)" },
+        animate: { opacity: 1, scale: 1, filter: "blur(0px)" },
+        exit: { opacity: 0, scale: 0.94, filter: "blur(6px)" },
+        transition: spring,
+      };
   const [d, set] = useState<Snapshot>(),
     [error, fail] = useState(""),
     [focus, pick] = useState(""),
@@ -383,17 +430,12 @@ export default function Board({ mode }: { mode: string }) {
                   <h2>Report queue</h2>
                   <b>{reports.length}</b>
                 </div>
-                <div className="filters">
-                  {["All", "High risk", "Unassigned"].map((x) => (
-                    <button
-                      key={x}
-                      className={x === filter ? "active" : ""}
-                      onClick={() => show(x)}
-                    >
-                      {x}
-                    </button>
-                  ))}
-                </div>
+                <Segmented
+                  label="Filter reports"
+                  options={["All", "High risk", "Unassigned"] as const}
+                  value={filter as "All"}
+                  onChange={(x) => show(x)}
+                />
               </div>
               {!reports.length && (
                 <p className="pad">
@@ -422,6 +464,7 @@ export default function Board({ mode }: { mode: string }) {
                     >
                       <button
                         className="entry"
+                        aria-expanded={selected === r}
                         onClick={() => pick(selected === r ? "" : "r" + r.rid)}
                       >
                         {med && (
@@ -446,38 +489,54 @@ export default function Board({ mode }: { mode: string }) {
                           <span>
                             {r.rid} · {r.status}
                           </span>
-                          <span>{selected === r ? "Hide" : "Why?"} </span>
+                          <motion.span
+                            className="disclose"
+                            aria-hidden
+                            animate={{ rotate: selected === r ? 180 : 0 }}
+                            transition={spring}
+                          >
+                            <ChevronDown size={16} />
+                          </motion.span>
                         </div>
                       </button>
-                      {selected === r && (
-                        <motion.div
-                          initial={{ opacity: 0 }}
-                          animate={{ opacity: 1 }}
-                          className="why"
-                        >
-                          <p>{r.text}</p>
-                          <p>{d.plan.reasons[r.rid]}</p>
-                          {d.plan.assignments[r.rid] && (
-                            <a
-                              href={
-                                "/shelter/?code=" +
-                                encodeURIComponent(d.plan.assignments[r.rid])
-                              }
-                            >
-                              Manage shelter <ArrowUpRight size={16} />
-                            </a>
-                          )}
-                          {r.clusterId === r.rid && (
-                            <button
-                              onClick={() =>
-                                submit({ type: "split", rid: r.rid })
-                              }
-                            >
-                              Split cluster
-                            </button>
-                          )}
-                        </motion.div>
-                      )}
+                      <AnimatePresence initial={false}>
+                        {selected === r && (
+                          <motion.div
+                            key="why"
+                            initial={{ opacity: 0, height: 0, y: -6 }}
+                            animate={{ opacity: 1, height: "auto", y: 0 }}
+                            exit={{ opacity: 0, height: 0, y: -6 }}
+                            transition={spring}
+                            style={{
+                              overflow: "hidden",
+                              transformOrigin: "top",
+                            }}
+                            className="why"
+                          >
+                            <p>{r.text}</p>
+                            <p>{d.plan.reasons[r.rid]}</p>
+                            {d.plan.assignments[r.rid] && (
+                              <a
+                                href={
+                                  "/shelter/?code=" +
+                                  encodeURIComponent(d.plan.assignments[r.rid])
+                                }
+                              >
+                                Manage shelter <ArrowUpRight size={16} />
+                              </a>
+                            )}
+                            {r.clusterId === r.rid && (
+                              <button
+                                onClick={() =>
+                                  submit({ type: "split", rid: r.rid })
+                                }
+                              >
+                                Split cluster
+                              </button>
+                            )}
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
                     </article>
                   );
                 })}
@@ -486,25 +545,44 @@ export default function Board({ mode }: { mode: string }) {
               <City d={d} focus={focus} onPick={pick} />
               <div className="info">
                 <span>{d.completed} sheltered</span> · {d.plan.solveMs} ms ·{" "}
-                {d.approx ? "Approx. travel" : "Road matrix"} · Area pins
+                {d.approx ? "Approx. travel" : "Road matrix"} ·{" "}
+                {d.audit?.ok === false ? (
+                  <b
+                    className="audit bad"
+                    title={(d.audit.errors as string[]).join("; ")}
+                  >
+                    Audit failed
+                  </b>
+                ) : (
+                  <b className="audit">✓ Plan audited</b>
+                )}
               </div>
-              {focus.startsWith("s") && (
-                <a
-                  className="popup"
-                  href={"/shelter/?code=" + encodeURIComponent(site.code)}
-                >
-                  <House />
-                  {site.name} · {bed.freeEstimate} free · {bed.confidence}
-                  <ChevronRight />
-                </a>
-              )}
-              {focus.startsWith("v") && (
-                <a className="popup" href={"/van/?id=" + v.vanId}>
-                  <Truck />
-                  {v.vanId} · Open crew view
-                  <ChevronRight />
-                </a>
-              )}
+              <AnimatePresence>
+                {focus.startsWith("s") && (
+                  <motion.a
+                    key={"s" + site.code}
+                    {...pop}
+                    className="popup"
+                    href={"/shelter/?code=" + encodeURIComponent(site.code)}
+                  >
+                    <House />
+                    {site.name} · {bed.freeEstimate} free · {bed.confidence}
+                    <ChevronRight />
+                  </motion.a>
+                )}
+                {focus.startsWith("v") && (
+                  <motion.a
+                    key={"v" + v.vanId}
+                    {...pop}
+                    className="popup"
+                    href={"/van/?id=" + v.vanId}
+                  >
+                    <Truck />
+                    {v.vanId} · Open crew view
+                    <ChevronRight />
+                  </motion.a>
+                )}
+              </AnimatePresence>
             </div>
             <aside className="fleet">
               <Comparison d={d} />
@@ -528,16 +606,31 @@ export default function Board({ mode }: { mode: string }) {
                         <Truck size={18} />
                         {van.vanId}
                       </span>
-                      <span className="muted">
-                        {van.onboard.reduce(
+                      {(() => {
+                        const aboard = van.onboard.reduce(
                           (a, id) =>
                             a +
                             (d.reports.find((r) => r.rid === id)?.fields
                               .count || 0),
                           0,
-                        )}{" "}
-                        / {van.capacity} aboard
-                      </span>
+                        );
+                        return (
+                          <span
+                            className="seats"
+                            aria-label={
+                              aboard + " of " + van.capacity + " seats taken"
+                            }
+                            title={aboard + " / " + van.capacity + " aboard"}
+                          >
+                            {Array.from({ length: van.capacity }, (_, i) => (
+                              <i
+                                key={i}
+                                className={i < aboard ? "taken" : ""}
+                              />
+                            ))}
+                          </span>
+                        );
+                      })()}
                     </div>
                     <div className="bar muted">
                       <span>
@@ -565,20 +658,17 @@ export default function Board({ mode }: { mode: string }) {
               {playing ? <Pause size={18} /> : <Play size={18} />}
             </button>
             <strong>{fmt(seek ?? d.minute)}</strong>
-            <select
-              aria-label="Replay speed"
-              value={speed}
-              onChange={(e) => {
-                rate(+e.target.value);
-                dispatch(d.minute, playing, +e.target.value);
+            <Segmented
+              small
+              label="Replay speed"
+              options={[1, 30, 60] as const}
+              value={speed as 1}
+              format={(x) => x + "×"}
+              onChange={(x) => {
+                rate(x);
+                dispatch(d.minute, playing, x);
               }}
-            >
-              {[1, 30, 60].map((x) => (
-                <option key={x} value={x}>
-                  {x}×
-                </option>
-              ))}
-            </select>
+            />
             <span>22:00</span>
             <input
               aria-label="Night timeline"
@@ -586,6 +676,11 @@ export default function Board({ mode }: { mode: string }) {
               min="0"
               max="360"
               value={seek ?? d.minute}
+              style={
+                {
+                  "--p": ((seek ?? d.minute) / 360) * 100 + "%",
+                } as React.CSSProperties
+              }
               onChange={(e) => scrub(+e.target.value)}
               onPointerUp={(e) => {
                 dispatch(+e.currentTarget.value, false);

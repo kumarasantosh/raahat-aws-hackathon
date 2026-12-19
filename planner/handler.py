@@ -13,9 +13,6 @@ from contracts.schema import Report, Shelter, Van
 
 
 def compute(meta, at):
-    from engine import snapshot
-    from planner.weights import compatible, km
-
     info = table().get_item(Key={"PK": "DATA", "SK": "META"}).get("Item")
     shelters = None
     if info:
@@ -25,11 +22,29 @@ def compute(meta, at):
         shelters = [
             Shelter.model_validate(x) for x in json.load(source["Body"])["shelters"]
         ]
-    now = weather(int(time.time()) // 900)
+    result = run(
+        int(meta["seed"]), at, [json.loads(e) for e in meta["events"]], shelters
+    )
+    if info:
+        result["snapshot"] = json.loads(info["snapshot"])
+    result["plan"]["nightId"] = meta["nightId"]
+    return result
+
+
+def run(seed, at, events, shelters=None):
+    """Plan one minute with live weather and, if enabled, Amazon Location travel times."""
+    from engine import snapshot
+    from planner.weights import compatible, km
+
+    now = (
+        weather(int(time.time()) // 900)
+        if os.getenv("LIVE_WEATHER", "1") == "1"
+        else None
+    )
     args = {
-        "seed": int(meta["seed"]),
+        "seed": seed,
         "minute": at,
-        "events": [json.loads(e) for e in meta["events"]],
+        "events": events,
         "temp": now["apparent_temperature"] if now else 5,
         "shelters": shelters,
     }
@@ -59,10 +74,7 @@ def compute(meta, at):
         if travel.times:
             result = snapshot(**args, travel=travel)
             result["approx"] = travel.approx
-    if info:
-        result["snapshot"] = json.loads(info["snapshot"])
     result["weather"] = now
-    result["plan"]["nightId"] = meta["nightId"]
     return result
 
 

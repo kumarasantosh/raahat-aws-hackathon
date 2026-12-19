@@ -83,6 +83,9 @@ export type Weather = {
 export type Snapshot1 = {
   [k: string]: string;
 } | null;
+export type Audit = {
+  [k: string]: boolean | string[];
+} | null;
 
 export interface Snapshot {
   shelters: Shelters;
@@ -98,6 +101,7 @@ export interface Snapshot {
   seed: Seed;
   weather?: Weather;
   snapshot?: Snapshot1;
+  audit?: Audit;
 }
 export interface Shelter {
   code: Code;

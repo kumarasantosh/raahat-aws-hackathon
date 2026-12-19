@@ -20,6 +20,7 @@ class Snapshot(BaseModel):
     seed: int
     weather: dict[str, float | str] | None = None
     snapshot: dict[str, str] | None = None
+    audit: dict[str, bool | list[str]] | None = None
 
 
 schema = Snapshot.model_json_schema(mode="serialization")
