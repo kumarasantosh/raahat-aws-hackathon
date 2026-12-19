@@ -1,0 +1,265 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: Raahat simulation backend
+Parameters:
+  Origin:
+    Type: String
+    Default: http://localhost:3000
+  NovaProfile:
+    Type: String
+    Default: ''
+  NovaRegion:
+    Type: String
+    Default: ap-south-1
+  LocationRegion:
+    Type: String
+    Default: ap-south-1
+  UseRoutes:
+    Type: String
+    Default: '0'
+    AllowedValues: ['0','1']
+  UsePlaces:
+    Type: String
+    Default: '0'
+    AllowedValues: ['0','1']
+Globals:
+  Function:
+    Timeout: 25
+    MemorySize: 512
+    Environment:
+      Variables:
+        TABLE: !Ref Nights
+Resources:
+  Nights:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: PK, AttributeType: S}
+        - {AttributeName: SK, AttributeType: S}
+        - {AttributeName: lookupKey, AttributeType: S}
+      KeySchema:
+        - {AttributeName: PK, KeyType: HASH}
+        - {AttributeName: SK, KeyType: RANGE}
+      GlobalSecondaryIndexes:
+        - IndexName: Lookup
+          KeySchema:
+            - {AttributeName: lookupKey, KeyType: HASH}
+          Projection:
+            ProjectionType: INCLUDE
+            NonKeyAttributes: [nightId, ttl]
+      TimeToLiveSpecification: {AttributeName: ttl, Enabled: true}
+  Archive:
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        IgnorePublicAcls: true
+        BlockPublicPolicy: true
+        RestrictPublicBuckets: true
+      LifecycleConfiguration:
+        Rules:
+          - {Status: Enabled, ExpirationInDays: 30}
+  Http:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 10
+        ThrottlingRateLimit: 3
+      CorsConfiguration:
+        AllowHeaders: [Authorization, Content-Type]
+        AllowMethods: [GET, POST, OPTIONS]
+        AllowOrigins: [!Ref Origin, 'http://localhost:3000']
+  Api:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      Runtime: python3.12
+      Handler: backend.api.handler
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:Query]
+              Resource: [!GetAtt Nights.Arn, !Sub '${Nights.Arn}/index/Lookup']
+        - EventBridgePutEventsPolicy: {EventBusName: default}
+      Events:
+        Tick:
+          Type: Schedule
+          Properties: {Schedule: rate(1 minute)}
+        Night:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Http, Path: '/nights', Method: POST}
+        Actions:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Http, Path: '/nights/{proxy+}', Method: ANY}
+        Snapshot:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Http, Path: '/snapshot', Method: GET}
+  Parse:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      Runtime: python3.12
+      Handler: backend.parse_report.handler
+      Environment:
+        Variables:
+          NOVA_PROFILE: !Ref NovaProfile
+          NOVA_REGION: !Ref NovaRegion
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: dynamodb:GetItem
+              Resource: !GetAtt Nights.Arn
+            - Effect: Allow
+              Action: [bedrock:InvokeModel, bedrock:InvokeModelWithResponseStream]
+              Resource:
+                - !Sub 'arn:${AWS::Partition}:bedrock:*::foundation-model/amazon.nova*'
+                - !Sub 'arn:${AWS::Partition}:bedrock:${NovaRegion}:${AWS::AccountId}:inference-profile/*amazon.nova*'
+      Events:
+        Extract:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Http, Path: /parse, Method: POST}
+  Ingest:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      Runtime: python3.12
+      Handler: backend.ingest_job.handler
+      Timeout: 600
+      Environment:
+        Variables:
+          BUCKET: !Ref Archive
+          USE_PLACES: !Ref UsePlaces
+          LOCATION_REGION: !Ref LocationRegion
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: [dynamodb:BatchWriteItem, dynamodb:PutItem]
+              Resource: !GetAtt Nights.Arn
+            - Effect: Allow
+              Action: s3:PutObject
+              Resource: !Sub '${Archive.Arn}/snapshots/*'
+            - Effect: Allow
+              Action: geo-places:Geocode
+              Resource: !Sub 'arn:${AWS::Partition}:geo-places:${LocationRegion}::provider/default'
+      Events:
+        TwiceDaily:
+          Type: Schedule
+          Properties: {Schedule: 'cron(0 4,16 * * ? *)'}
+  Planner:
+    Type: AWS::Serverless::Function
+    Metadata:
+      Dockerfile: planner/Dockerfile
+      DockerContext: .
+      DockerTag: py312
+    Properties:
+      PackageType: Image
+      MemorySize: 3008
+      Timeout: 60
+      Environment:
+        Variables:
+          BUCKET: !Ref Archive
+          USE_ROUTES: !Ref UseRoutes
+          LOCATION_REGION: !Ref LocationRegion
+      Policies:
+        - EventBridgePutEventsPolicy: {EventBusName: default}
+        - Statement:
+            - Effect: Allow
+              Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:UpdateItem]
+              Resource: !GetAtt Nights.Arn
+            - Effect: Allow
+              Action: s3:GetObject
+              Resource: !Sub '${Archive.Arn}/snapshots/*'
+            - Effect: Allow
+              Action: geo-routes:CalculateRouteMatrix
+              Resource: !Sub 'arn:${AWS::Partition}:geo-routes:${LocationRegion}::provider/default'
+      Events:
+        Change:
+          Type: EventBridgeRule
+          Properties:
+            Pattern: {source: [raahat], detail-type: [Changed]}
+  Socket:
+    Type: AWS::ApiGatewayV2::Api
+    Properties:
+      Name: Raahat
+      ProtocolType: WEBSOCKET
+      RouteSelectionExpression: '$request.body.action'
+  Connections:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      Runtime: python3.12
+      Handler: backend.ws.handler
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:DeleteItem]
+              Resource: !GetAtt Nights.Arn
+  AllowSocket:
+    Type: AWS::Lambda::Permission
+    Properties:
+      Action: lambda:InvokeFunction
+      FunctionName: !Ref Connections
+      Principal: apigateway.amazonaws.com
+      SourceArn: !Sub 'arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Socket}/live/*'
+  Integration:
+    Type: AWS::ApiGatewayV2::Integration
+    Properties:
+      ApiId: !Ref Socket
+      IntegrationType: AWS_PROXY
+      IntegrationMethod: POST
+      IntegrationUri: !Sub 'arn:${AWS::Partition}:apigateway:${AWS::Region}:lambda:path/2015-03-31/functions/${Connections.Arn}/invocations'
+  Connect:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref Socket
+      RouteKey: '$connect'
+      Target: !Sub 'integrations/${Integration}'
+  Disconnect:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref Socket
+      RouteKey: '$disconnect'
+      Target: !Sub 'integrations/${Integration}'
+  Stage:
+    Type: AWS::ApiGatewayV2::Stage
+    DependsOn: [Connect, Disconnect]
+    Properties:
+      ApiId: !Ref Socket
+      AutoDeploy: true
+      StageName: live
+  Push:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      Runtime: python3.12
+      Handler: backend.ws.push
+      Environment:
+        Variables:
+          WS_ENDPOINT: !Sub 'https://${Socket}.execute-api.${AWS::Region}.${AWS::URLSuffix}/live'
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: dynamodb:Query
+              Resource: !Sub '${Nights.Arn}/index/Lookup'
+            - Effect: Allow
+              Action: dynamodb:DeleteItem
+              Resource: !GetAtt Nights.Arn
+            - Effect: Allow
+              Action: execute-api:ManageConnections
+              Resource: !Sub 'arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Socket}/live/POST/@connections/*'
+      Events:
+        Planned:
+          Type: EventBridgeRule
+          Properties:
+            Pattern: {source: [raahat], detail-type: [Planned]}
+  Dashboard:
+    Type: AWS::CloudWatch::Dashboard
+    Properties:
+      DashboardBody: !Sub |
+        {"widgets":[{"type":"metric","properties":{"region":"${AWS::Region}","title":"Planner duration (ms)","metrics":[["AWS/Lambda","Duration","FunctionName","${Planner}"]],"period":60,"stat":"Maximum"}}]}
+Outputs:
+  ApiUrl:
+    Value: !Sub 'https://${Http}.execute-api.${AWS::Region}.${AWS::URLSuffix}'
+  WsUrl:
+    Value: !Sub 'wss://${Socket}.execute-api.${AWS::Region}.${AWS::URLSuffix}/live'

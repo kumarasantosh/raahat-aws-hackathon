@@ -1,0 +1,11 @@
+version = 0.1
+[default.global.parameters]
+stack_name = "raahat"
+region = "ap-south-1"
+[default.build.parameters]
+use_container = true
+[default.deploy.parameters]
+confirm_changeset = true
+resolve_s3 = true
+resolve_image_repos = true
+capabilities = "CAPABILITY_IAM"
