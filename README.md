@@ -30,6 +30,4 @@ Across [20 simulated nights](bench/results.md), Raahat left **39% fewer people u
 
 ## AWS usage
 
-Raahat uses **AWS SAM CLI** to run two Lambda functions locally. In the 1:40 AM simulation, the API function returned a snapshot of **383 shelters**. The containerized planner processed **69 reports** and assigned **54** to vans.
-
-[Run the SAM verification](Verify.command) on Apple Silicon with AWS SAM CLI, Docker CLI and Colima.
+Raahat uses **AWS SAM CLI** to run two Lambda functions locally. In the 1:40 AM simulation, the API function returned a snapshot of **383 shelters**. The containerized planner processed **69 reports** and assigned **54** to vans
