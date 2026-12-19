@@ -3,10 +3,56 @@
 from datetime import datetime, timedelta
 
 
+def _review_reports(reports, start):
+    """Reconstruct eligible connected components via graph traversal for auditing."""
+    from math import cos, radians, sin
+
+    records = {}
+    pending = {}
+    for r in reports:
+        if datetime.fromisoformat(r.t) > start:
+            continue
+        if (
+            r.status in ("open", "assigned")
+            and not r.fields.unresponsive
+            and r.clusterId != "split"
+        ):
+            pending[r.rid] = r
+        else:
+            records[r.rid] = r
+    threshold = sin(0.075 / (2 * 6371)) ** 2
+    while pending:
+        key = min(pending, key=lambda k: datetime.fromisoformat(pending[k].t))
+        leader = pending.pop(key).model_copy(deep=True)
+        records[key] = leader
+        stack = [leader]
+        while stack:
+            current = stack.pop()
+            for rid, other in list(pending.items()):
+                if abs(
+                    datetime.fromisoformat(current.t) - datetime.fromisoformat(other.t)
+                ) > timedelta(minutes=30):
+                    continue
+                a, b = radians(current.lat), radians(other.lat)
+                if (
+                    sin((a - b) / 2) ** 2
+                    + cos(a) * cos(b) * sin(radians(current.lng - other.lng) / 2) ** 2
+                    > threshold
+                ):
+                    continue
+                stack.append(pending.pop(rid))
+                leader.fields.count = max(leader.fields.count, other.fields.count)
+                if other.fields.gender == "female":
+                    leader.fields.gender = "female"
+                if other.fields.ageGroup == "child":
+                    leader.fields.ageGroup = "child"
+    return records
+
+
 def check(plan, vans, reports, beds, shelters):
     errors = []
     fleet = {v.vanId: v for v in vans}
-    records = {r.rid: r for r in reports}
+    records = _review_reports(reports, datetime.fromisoformat(plan.createdAt))
     sites = {s.code: s for s in shelters}
     free = {b.code: b.freeEstimate for b in beds}
     seen = set()
@@ -41,7 +87,7 @@ def check(plan, vans, reports, beds, shelters):
                 errors.append("Invalid report")
                 continue
             f = r.fields
-            if eta < datetime.fromisoformat(r.t) or stop.people < f.count:
+            if eta < datetime.fromisoformat(r.t) or stop.people != f.count:
                 errors.append("Invalid time or count")
             if stop.type == "pickup":
                 if key in active or key in seen or key in served:
