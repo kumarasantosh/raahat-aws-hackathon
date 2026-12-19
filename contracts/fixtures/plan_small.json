@@ -1,0 +1,407 @@
+{
+  "planId": "fc3404d11c9e8532",
+  "nightId": "2026-12-19",
+  "createdAt": "2026-12-20T00:00:00+05:30",
+  "routes": [
+    {
+      "vanId": "V01",
+      "stops": []
+    },
+    {
+      "vanId": "V02",
+      "stops": [
+        {
+          "type": "pickup",
+          "ref": "R034",
+          "eta": "2026-12-20T00:09:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R034",
+          "eta": "2026-12-20T00:14:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R033",
+          "eta": "2026-12-20T00:18:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R033",
+          "eta": "2026-12-20T00:22:00+05:30",
+          "people": 1
+        }
+      ]
+    },
+    {
+      "vanId": "V03",
+      "stops": []
+    },
+    {
+      "vanId": "V04",
+      "stops": [
+        {
+          "type": "pickup",
+          "ref": "R022",
+          "eta": "2026-12-20T00:11:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R036",
+          "eta": "2026-12-20T01:01:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R023",
+          "eta": "2026-12-20T01:06:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R031",
+          "eta": "2026-12-20T01:24:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R004",
+          "eta": "2026-12-20T02:17:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R024",
+          "eta": "2026-12-20T02:20:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R024",
+          "eta": "2026-12-20T02:46:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R007",
+          "eta": "2026-12-20T03:13:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R007",
+          "eta": "2026-12-20T03:40:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R004",
+          "eta": "2026-12-20T03:42:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R023",
+          "eta": "2026-12-20T03:49:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R031",
+          "eta": "2026-12-20T03:51:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R036",
+          "eta": "2026-12-20T03:53:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R022",
+          "eta": "2026-12-20T04:00:00+05:30",
+          "people": 1
+        }
+      ]
+    },
+    {
+      "vanId": "V05",
+      "stops": [
+        {
+          "type": "pickup",
+          "ref": "R006",
+          "eta": "2026-12-20T00:23:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R016",
+          "eta": "2026-12-20T00:27:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R037",
+          "eta": "2026-12-20T00:30:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R028",
+          "eta": "2026-12-20T00:34:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R017",
+          "eta": "2026-12-20T00:56:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R015",
+          "eta": "2026-12-20T01:00:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R028",
+          "eta": "2026-12-20T01:22:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R015",
+          "eta": "2026-12-20T01:24:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R017",
+          "eta": "2026-12-20T01:26:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R037",
+          "eta": "2026-12-20T01:28:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R016",
+          "eta": "2026-12-20T01:30:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R006",
+          "eta": "2026-12-20T01:32:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R025",
+          "eta": "2026-12-20T01:38:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R030",
+          "eta": "2026-12-20T01:42:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R009",
+          "eta": "2026-12-20T01:50:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R009",
+          "eta": "2026-12-20T01:54:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R030",
+          "eta": "2026-12-20T02:01:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R025",
+          "eta": "2026-12-20T02:03:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R038",
+          "eta": "2026-12-20T02:10:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R029",
+          "eta": "2026-12-20T02:13:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R005",
+          "eta": "2026-12-20T02:16:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R032",
+          "eta": "2026-12-20T02:23:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R021",
+          "eta": "2026-12-20T02:32:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "pickup",
+          "ref": "R014",
+          "eta": "2026-12-20T02:36:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R029",
+          "eta": "2026-12-20T02:51:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R014",
+          "eta": "2026-12-20T02:53:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R021",
+          "eta": "2026-12-20T02:55:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R032",
+          "eta": "2026-12-20T02:57:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R005",
+          "eta": "2026-12-20T02:59:00+05:30",
+          "people": 1
+        },
+        {
+          "type": "drop",
+          "ref": "R038",
+          "eta": "2026-12-20T03:01:00+05:30",
+          "people": 1
+        }
+      ]
+    }
+  ],
+  "assignments": {
+    "R034": "023",
+    "R033": "022",
+    "R024": "026",
+    "R007": "026",
+    "R004": "026",
+    "R023": "099",
+    "R031": "099",
+    "R036": "099",
+    "R022": "006",
+    "R028": "022",
+    "R015": "022",
+    "R017": "022",
+    "R037": "022",
+    "R016": "022",
+    "R006": "022",
+    "R009": "099",
+    "R030": "006",
+    "R025": "006",
+    "R029": "099",
+    "R014": "099",
+    "R021": "099",
+    "R032": "099",
+    "R005": "099",
+    "R038": "099"
+  },
+  "dropped": [
+    "R001",
+    "R002",
+    "R003",
+    "R008",
+    "R010",
+    "R011",
+    "R013",
+    "R019",
+    "R020",
+    "R026",
+    "R035",
+    "R040"
+  ],
+  "reasons": {
+    "R034": "Van V02 · stop 1 · ETA 00:09. 759/1 Chabi Ganj Community center (reported, 268 free before reservation), 3 min from pickup. Heuristic 1.77 · adult, wet, 5°C feels-like.",
+    "R033": "Van V02 · stop 3 · ETA 00:18. Phool Mandi Building, Mori Gate (reported, 226 free before reservation), 2 min from pickup. Heuristic 1.18 · adult, 5°C feels-like.",
+    "R022": "Van V04 · stop 1 · ETA 00:11. S.P. Mukharjee Market (reported, 52 free before reservation), 59 min from pickup. Heuristic 2.70 · adult, wet, no blanket, 5°C feels-like.",
+    "R036": "Van V04 · stop 2 · ETA 01:01. Jama Masjid-1 (reported, 25 free before reservation), 30 min from pickup. Heuristic 2.44 · adult, wet, no blanket, 5°C feels-like.",
+    "R023": "Van V04 · stop 3 · ETA 01:06. Jama Masjid-1 (reported, 25 free before reservation), 32 min from pickup. Heuristic 2.88 · elderly, no blanket, 5°C feels-like.",
+    "R031": "Van V04 · stop 4 · ETA 01:24. Jama Masjid-1 (reported, 25 free before reservation), 38 min from pickup. Heuristic 1.67 · adult, no blanket, 5°C feels-like.",
+    "R004": "Van V04 · stop 5 · ETA 02:17. Community Center Hanuman Mandir Yamuna Bazar (First Floor) (reported, 192 free before reservation), 24 min from pickup. Heuristic 2.43 · elderly, 5°C feels-like.",
+    "R024": "Van V04 · stop 6 · ETA 02:20. Community Center Hanuman Mandir Yamuna Bazar (First Floor) (reported, 192 free before reservation), 24 min from pickup. Heuristic 2.05 · elderly, 5°C feels-like.",
+    "R007": "Van V04 · stop 8 · ETA 03:13. Community Center Hanuman Mandir Yamuna Bazar (First Floor) (reported, 192 free before reservation), 25 min from pickup. Heuristic 1.50 · adult, 5°C feels-like.",
+    "R006": "Van V05 · stop 1 · ETA 00:23. Phool Mandi Building, Mori Gate (reported, 226 free before reservation), 38 min from pickup. Heuristic 2.26 · adult, wet, 5°C feels-like.",
+    "R016": "Van V05 · stop 2 · ETA 00:27. Phool Mandi Building, Mori Gate (reported, 226 free before reservation), 39 min from pickup. Heuristic 1.44 · adult, 5°C feels-like.",
+    "R037": "Van V05 · stop 3 · ETA 00:30. Phool Mandi Building, Mori Gate (reported, 226 free before reservation), 39 min from pickup. Heuristic 1.10 · adult, 5°C feels-like.",
+    "R028": "Van V05 · stop 4 · ETA 00:34. Phool Mandi Building, Mori Gate (reported, 226 free before reservation), 38 min from pickup. Heuristic 1.99 · elderly, 5°C feels-like.",
+    "R017": "Van V05 · stop 5 · ETA 00:56. Phool Mandi Building, Mori Gate (reported, 226 free before reservation), 21 min from pickup. Heuristic 1.42 · adult, 5°C feels-like.",
+    "R015": "Van V05 · stop 6 · ETA 01:00. Phool Mandi Building, Mori Gate (reported, 226 free before reservation), 20 min from pickup. Heuristic 2.30 · elderly, 5°C feels-like.",
+    "R025": "Van V05 · stop 13 · ETA 01:38. S.P. Mukharjee Market (reported, 52 free before reservation), 3 min from pickup. Heuristic 2.88 · elderly, no blanket, 5°C feels-like.",
+    "R030": "Van V05 · stop 14 · ETA 01:42. S.P. Mukharjee Market (reported, 52 free before reservation), 4 min from pickup. Heuristic 1.20 · adult, 5°C feels-like.",
+    "R009": "Van V05 · stop 15 · ETA 01:50. Jama Masjid-1 (reported, 25 free before reservation), 2 min from pickup. Heuristic 2.09 · adult, no blanket, 5°C feels-like.",
+    "R038": "Van V05 · stop 19 · ETA 02:10. Jama Masjid-1 (reported, 25 free before reservation), 1 min from pickup. Heuristic 1.10 · adult, 5°C feels-like.",
+    "R029": "Van V05 · stop 20 · ETA 02:13. Jama Masjid-1 (reported, 25 free before reservation), 1 min from pickup. Heuristic 1.73 · adult, no blanket, 5°C feels-like.",
+    "R005": "Van V05 · stop 21 · ETA 02:16. Jama Masjid-1 (reported, 25 free before reservation), 2 min from pickup. Heuristic 2.41 · elderly, 5°C feels-like.",
+    "R032": "Van V05 · stop 22 · ETA 02:23. Jama Masjid-1 (reported, 25 free before reservation), 5 min from pickup. Heuristic 1.79 · adult, wet, 5°C feels-like.",
+    "R021": "Van V05 · stop 23 · ETA 02:32. Jama Masjid-1 (reported, 25 free before reservation), 12 min from pickup. Heuristic 1.81 · adult, no blanket, 5°C feels-like.",
+    "R014": "Van V05 · stop 24 · ETA 02:36. Jama Masjid-1 (reported, 25 free before reservation), 13 min from pickup. Heuristic 2.02 · adult, no blanket, 5°C feels-like.",
+    "R001": "No compatible bed, seat or route available by 04:00.",
+    "R002": "No compatible bed, seat or route available by 04:00.",
+    "R003": "No compatible bed, seat or route available by 04:00.",
+    "R008": "No compatible bed, seat or route available by 04:00.",
+    "R010": "No compatible bed, seat or route available by 04:00.",
+    "R011": "No compatible bed, seat or route available by 04:00.",
+    "R013": "No compatible bed, seat or route available by 04:00.",
+    "R019": "No compatible bed, seat or route available by 04:00.",
+    "R020": "No compatible bed, seat or route available by 04:00.",
+    "R026": "No compatible bed, seat or route available by 04:00.",
+    "R035": "No compatible bed, seat or route available by 04:00.",
+    "R040": "No compatible bed, seat or route available by 04:00."
+  },
+  "metrics": {
+    "openReports": 36,
+    "highRiskOpen": 29,
+    "peopleSheltered": 24,
+    "medianMinutesToShelter": 230.6,
+    "unreachedBefore4am": 14,
+    "vanKm": 137.9,
+    "baseline": null
+  },
+  "solveMs": 18,
+  "solverStatus": "ROUTING approx"
+}

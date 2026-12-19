@@ -1,0 +1,422 @@
+[
+  {
+    "code": "023",
+    "name": "759/1 Chabi Ganj Community center",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 280,
+    "lat": 28.666,
+    "lng": 77.229,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "027",
+    "name": "Ganda Nallah (1st Floor) MCD Community Center, Kashmire Gate",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.666,
+    "lng": 77.229,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "058",
+    "name": "811/1 Kashmere Gate",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.666,
+    "lng": 77.229,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "629",
+    "name": "Community Hall at 759/Ward-I, Chabi Ganj (1st & 2nd Floor).",
+    "type": "TEMPORARY BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.666,
+    "lng": 77.229,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 27,
+    "reportedLastNight": true
+  },
+  {
+    "code": "006",
+    "name": "S.P. Mukharjee Market",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "011",
+    "name": "Fatehpuri Old Delhi Railway Station",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 450,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "066",
+    "name": "Hall No. 4, Fatehpuri",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 150,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "252",
+    "name": "Porta Cabin-1, Dangal Maidan Parking near Town Hall Chandni Chowk.",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 23,
+    "reportedLastNight": true
+  },
+  {
+    "code": "253",
+    "name": "Porta Cabin-2, Dangal Maidan Parking near Town Hall Chandni Chowk.",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 130,
+    "lat": 28.66,
+    "lng": 77.223,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 24,
+    "reportedLastNight": true
+  },
+  {
+    "code": "022",
+    "name": "Phool Mandi Building, Mori Gate",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 250,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 24,
+    "reportedLastNight": true
+  },
+  {
+    "code": "089",
+    "name": "Mori Gate- BVK",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "136",
+    "name": "Mori Gate Gole Chakar",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "161",
+    "name": "Mori Gate Terminal - 1",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 70,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "210",
+    "name": "Mori Gate Terminal - 2",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 12,
+    "reportedLastNight": true
+  },
+  {
+    "code": "630",
+    "name": "CFC at Phool Mandi (1st & 2nd Floor).",
+    "type": "TEMPORARY BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 100,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "679",
+    "name": "Mori Gate Terminal Khoa Mandi near NS 210",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.665,
+    "lng": 77.221,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 11,
+    "reportedLastNight": true
+  },
+  {
+    "code": "026",
+    "name": "Community Center Hanuman Mandir Yamuna Bazar (First Floor)",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 210,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 18,
+    "reportedLastNight": true
+  },
+  {
+    "code": "177",
+    "name": "Priyadarshnay Colony Yamuna Bazar",
+    "type": "RCC BUILDING",
+    "tags": [
+      "general"
+    ],
+    "capacity": 60,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "098",
+    "name": "Yamuna Bazar Old Bridge",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 24,
+    "reportedLastNight": true
+  },
+  {
+    "code": "116",
+    "name": "Hanuman Mandir Yamuna Bazar",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 14,
+    "reportedLastNight": true
+  },
+  {
+    "code": "215",
+    "name": "Yamuna Bajar Near Hanuman Mandir",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 13,
+    "reportedLastNight": true
+  },
+  {
+    "code": "228",
+    "name": "Behind Hanuman Mandir",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 10,
+    "reportedLastNight": true
+  },
+  {
+    "code": "555",
+    "name": "Old Yamuna Bridge (Iron Brigde) behind NS 98",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "707",
+    "name": "Old Yamuna Bridge 2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 22,
+    "reportedLastNight": true
+  },
+  {
+    "code": "713",
+    "name": "Old Yamuna Bridge 3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 21,
+    "reportedLastNight": true
+  },
+  {
+    "code": "714",
+    "name": "Old Yamuna Bridge 4",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 20,
+    "reportedLastNight": true
+  },
+  {
+    "code": "785",
+    "name": "Old Hanuman Mandir-1",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "786",
+    "name": "Old Hanuman Mandir-2",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "787",
+    "name": "Old Hanuman Mandir-3",
+    "type": "TENT",
+    "tags": [
+      "general"
+    ],
+    "capacity": 20,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": null,
+    "reportedLastNight": false
+  },
+  {
+    "code": "099",
+    "name": "Jama Masjid-1",
+    "type": "PORTA CABIN",
+    "tags": [
+      "general"
+    ],
+    "capacity": 50,
+    "lat": 28.651,
+    "lng": 77.233,
+    "geocodeConfidence": 0.2,
+    "lastNightOccupancy": 25,
+    "reportedLastNight": true
+  }
+]

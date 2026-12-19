@@ -1,0 +1,857 @@
+{
+  "vans": [
+    {
+      "vanId": "V01",
+      "cluster": "Cluster-3",
+      "agency": "Sadik Massih Medical Social Servant Society",
+      "capacity": 6,
+      "lat": 28.65,
+      "lng": 77.204,
+      "status": "idle",
+      "onboard": []
+    },
+    {
+      "vanId": "V02",
+      "cluster": "Cluster-4",
+      "agency": "Jyoti Samajik Sewa Sanstha",
+      "capacity": 6,
+      "lat": 28.674,
+      "lng": 77.209,
+      "status": "idle",
+      "onboard": []
+    },
+    {
+      "vanId": "V03",
+      "cluster": "Cluster-5",
+      "agency": "Jyoti Samajik Sewa Sanstha",
+      "capacity": 6,
+      "lat": 28.678,
+      "lng": 77.206,
+      "status": "idle",
+      "onboard": []
+    },
+    {
+      "vanId": "V04",
+      "cluster": "Cluster-6",
+      "agency": "Safe Approach For Nascent Termination of Social Hazard",
+      "capacity": 6,
+      "lat": 28.605,
+      "lng": 77.047,
+      "status": "idle",
+      "onboard": []
+    },
+    {
+      "vanId": "V05",
+      "cluster": "Cluster-7",
+      "agency": "Safe Approach For Nascent Termination of Social Hazard",
+      "capacity": 6,
+      "lat": 28.655,
+      "lng": 77.125,
+      "status": "idle",
+      "onboard": []
+    }
+  ],
+  "reports": [
+    {
+      "rid": "R001",
+      "t": "2026-12-19T22:00:56+05:30",
+      "lat": 28.591074,
+      "lng": 77.258498,
+      "text": "Sarai Kale Khan ISBT ke paas ek mahila. Thand mein baithe hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R002",
+      "t": "2026-12-19T22:01:06+05:30",
+      "lat": 28.640921,
+      "lng": 77.218564,
+      "text": "New Delhi Station ke paas ek mahila. Thand mein baithe hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R003",
+      "t": "2026-12-19T22:10:05+05:30",
+      "lat": 28.662013,
+      "lng": 77.229394,
+      "text": "Old Delhi Railway Station ke paas ek mahila. Footpath par hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R004",
+      "t": "2026-12-19T22:12:32+05:30",
+      "lat": 28.680471,
+      "lng": 77.310072,
+      "text": "GTB Hospital ke paas ek aadmi. Khule mein hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R005",
+      "t": "2026-12-19T22:13:36+05:30",
+      "lat": 28.6481,
+      "lng": 77.234266,
+      "text": "Jama Masjid ke paas ek buzurg aadmi. Footpath par hain.",
+      "fields": {
+        "ageGroup": "elderly",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R006",
+      "t": "2026-12-19T22:13:47+05:30",
+      "lat": 28.71094,
+      "lng": 77.113692,
+      "text": "Rohini West Metro ke paas ek aadmi. Footpath par hain. Kapde geele hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": true,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R007",
+      "t": "2026-12-19T22:14:41+05:30",
+      "lat": 28.687875,
+      "lng": 77.310387,
+      "text": "GTB Hospital ke paas ek aadmi. Footpath par hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R008",
+      "t": "2026-12-19T22:15:35+05:30",
+      "lat": 28.656398,
+      "lng": 77.218056,
+      "text": "Lahori Gate ke paas ek aadmi. Thand mein baithe hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R009",
+      "t": "2026-12-19T22:16:24+05:30",
+      "lat": 28.652385,
+      "lng": 77.229778,
+      "text": "Jama Masjid ke paas ek aadmi. Thand mein baithe hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R010",
+      "t": "2026-12-19T22:17:11+05:30",
+      "lat": 28.551541,
+      "lng": 77.254191,
+      "text": "Nehru Place Metro ke paas ek bachcha. Footpath par hain. Kambal nahi hai. Kapde geele hain.",
+      "fields": {
+        "ageGroup": "child",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": true,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R011",
+      "t": "2026-12-19T22:19:19+05:30",
+      "lat": 28.667776,
+      "lng": 77.220002,
+      "text": "Mori Gate ke paas ek mahila. Footpath par hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R012",
+      "t": "2026-12-19T22:22:32+05:30",
+      "lat": 28.655791,
+      "lng": 77.218234,
+      "text": "Lahori Gate ke paas 2 log, ek buzurg aadmi bhi. Thand mein baithe hain.",
+      "fields": {
+        "ageGroup": "elderly",
+        "gender": "male",
+        "count": 2,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R013",
+      "t": "2026-12-19T22:23:03+05:30",
+      "lat": 28.568423,
+      "lng": 77.207499,
+      "text": "AIIMS Gate 4 ke paas ek mahila. Khule mein hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R014",
+      "t": "2026-12-19T22:23:36+05:30",
+      "lat": 28.624684,
+      "lng": 77.209212,
+      "text": "Bangla Sahib ke paas ek aadmi. Khule mein hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R015",
+      "t": "2026-12-19T22:23:59+05:30",
+      "lat": 28.708914,
+      "lng": 77.182794,
+      "text": "Azadpur flyover ke paas ek buzurg aadmi. Khule mein hain.",
+      "fields": {
+        "ageGroup": "elderly",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R016",
+      "t": "2026-12-19T22:24:03+05:30",
+      "lat": 28.714939,
+      "lng": 77.113057,
+      "text": "Rohini West Metro ke paas ek aadmi. Khule mein hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R017",
+      "t": "2026-12-19T22:27:40+05:30",
+      "lat": 28.707309,
+      "lng": 77.179369,
+      "text": "Azadpur flyover ke paas ek aadmi. Khule mein hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R018",
+      "t": "2026-12-19T22:29:25+05:30",
+      "lat": 28.680453,
+      "lng": 77.310631,
+      "text": "GTB Hospital ke paas ek buzurg aadmi. Khule mein hain.",
+      "fields": {
+        "ageGroup": "elderly",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R019",
+      "t": "2026-12-19T22:40:03+05:30",
+      "lat": 28.68613,
+      "lng": 77.307174,
+      "text": "GTB Hospital ke paas ek mahila. Footpath par hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R020",
+      "t": "2026-12-19T22:42:35+05:30",
+      "lat": 28.643138,
+      "lng": 77.217756,
+      "text": "New Delhi Station ke paas ek buzurg mahila. Khule mein hain.",
+      "fields": {
+        "ageGroup": "elderly",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R021",
+      "t": "2026-12-19T22:46:27+05:30",
+      "lat": 28.629396,
+      "lng": 77.20696,
+      "text": "Bangla Sahib ke paas ek aadmi. Footpath par hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R022",
+      "t": "2026-12-19T22:46:50+05:30",
+      "lat": 28.583658,
+      "lng": 77.059003,
+      "text": "Dwarka Sector 10 ke paas ek aadmi. Footpath par hain. Kambal nahi hai. Kapde geele hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": true,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R023",
+      "t": "2026-12-19T22:47:12+05:30",
+      "lat": 28.565355,
+      "lng": 77.206957,
+      "text": "AIIMS Gate 4 ke paas ek buzurg aadmi. Khule mein hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "elderly",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R024",
+      "t": "2026-12-19T22:47:21+05:30",
+      "lat": 28.682513,
+      "lng": 77.308616,
+      "text": "GTB Hospital ke paas ek buzurg aadmi. Thand mein baithe hain.",
+      "fields": {
+        "ageGroup": "elderly",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R025",
+      "t": "2026-12-19T22:47:23+05:30",
+      "lat": 28.656134,
+      "lng": 77.217383,
+      "text": "Lahori Gate ke paas ek buzurg aadmi. Thand mein baithe hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "elderly",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R026",
+      "t": "2026-12-19T22:49:09+05:30",
+      "lat": 28.626434,
+      "lng": 77.077876,
+      "text": "Janakpuri West Metro ke paas 2 log, ek aadmi bhi. Thand mein baithe hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 2,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R027",
+      "t": "2026-12-19T22:52:34+05:30",
+      "lat": 28.64354,
+      "lng": 77.217272,
+      "text": "New Delhi Station ke paas ek aadmi. Footpath par hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R028",
+      "t": "2026-12-19T22:53:15+05:30",
+      "lat": 28.712871,
+      "lng": 77.116498,
+      "text": "Rohini West Metro ke paas ek buzurg aadmi. Thand mein baithe hain.",
+      "fields": {
+        "ageGroup": "elderly",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R029",
+      "t": "2026-12-19T22:54:10+05:30",
+      "lat": 28.650106,
+      "lng": 77.232461,
+      "text": "Jama Masjid ke paas ek aadmi. Footpath par hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R030",
+      "t": "2026-12-19T22:59:19+05:30",
+      "lat": 28.656064,
+      "lng": 77.211835,
+      "text": "Lahori Gate ke paas ek aadmi. Thand mein baithe hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R031",
+      "t": "2026-12-19T23:00:33+05:30",
+      "lat": 28.549496,
+      "lng": 77.253504,
+      "text": "Nehru Place Metro ke paas ek aadmi. Thand mein baithe hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R032",
+      "t": "2026-12-19T23:01:23+05:30",
+      "lat": 28.642565,
+      "lng": 77.220545,
+      "text": "New Delhi Station ke paas ek aadmi. Thand mein baithe hain. Kapde geele hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": true,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R033",
+      "t": "2026-12-19T23:02:42+05:30",
+      "lat": 28.666728,
+      "lng": 77.224782,
+      "text": "Mori Gate ke paas ek aadmi. Footpath par hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R034",
+      "t": "2026-12-19T23:03:28+05:30",
+      "lat": 28.673913,
+      "lng": 77.229066,
+      "text": "Kashmere Gate ISBT ke paas ek aadmi. Khule mein hain. Kapde geele hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": true,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R035",
+      "t": "2026-12-19T23:04:45+05:30",
+      "lat": 28.665516,
+      "lng": 77.222551,
+      "text": "Mori Gate ke paas ek mahila. Thand mein baithe hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R036",
+      "t": "2026-12-19T23:05:38+05:30",
+      "lat": 28.571358,
+      "lng": 77.208274,
+      "text": "AIIMS Gate 4 ke paas ek aadmi. Thand mein baithe hain. Kambal nahi hai. Kapde geele hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": true,
+        "wet": true,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R037",
+      "t": "2026-12-19T23:14:48+05:30",
+      "lat": 28.716286,
+      "lng": 77.115182,
+      "text": "Rohini West Metro ke paas ek aadmi. Khule mein hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R038",
+      "t": "2026-12-19T23:15:23+05:30",
+      "lat": 28.650876,
+      "lng": 77.23311,
+      "text": "Jama Masjid ke paas ek aadmi. Thand mein baithe hain.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "male",
+        "count": 1,
+        "noBlanket": false,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R039",
+      "t": "2026-12-19T23:17:44+05:30",
+      "lat": 28.665081,
+      "lng": 77.222564,
+      "text": "Mori Gate ke paas ek mahila. Footpath par hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    },
+    {
+      "rid": "R040",
+      "t": "2026-12-19T23:19:13+05:30",
+      "lat": 28.648182,
+      "lng": 77.314932,
+      "text": "Anand Vihar ISBT ke paas ek mahila. Thand mein baithe hain. Kambal nahi hai.",
+      "fields": {
+        "ageGroup": "adult",
+        "gender": "female",
+        "count": 1,
+        "noBlanket": true,
+        "wet": false,
+        "unresponsive": false,
+        "notes": null
+      },
+      "risk": null,
+      "clusterId": null,
+      "status": "open",
+      "simulated": true
+    }
+  ],
+  "seed": 7
+}

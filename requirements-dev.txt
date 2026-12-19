@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest
+httpx
+moto[dynamodb,s3,events]
+playwright
+ruff

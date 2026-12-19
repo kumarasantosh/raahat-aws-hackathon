@@ -1,0 +1,15 @@
+{
+  "fields": {
+    "ageGroup": "adult",
+    "gender": "female",
+    "count": 1,
+    "noBlanket": true,
+    "wet": false,
+    "unresponsive": false,
+    "notes": null
+  },
+  "sourceQuotes": [
+    "Sarai Kale Khan ISBT ke paas ek mahila. Thand mein baithe hain. Kambal nahi hai."
+  ],
+  "confidence": 0.8
+}

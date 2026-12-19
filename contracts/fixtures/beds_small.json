@@ -1,0 +1,212 @@
+[
+  {
+    "code": "023",
+    "freeEstimate": 268,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "027",
+    "freeEstimate": 88,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "058",
+    "freeEstimate": 20,
+    "confidence": "unknown",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "629",
+    "freeEstimate": 73,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "006",
+    "freeEstimate": 52,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "011",
+    "freeEstimate": 131,
+    "confidence": "stale",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "066",
+    "freeEstimate": 23,
+    "confidence": "stale",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "252",
+    "freeEstimate": 77,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "253",
+    "freeEstimate": 106,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "022",
+    "freeEstimate": 226,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "089",
+    "freeEstimate": 50,
+    "confidence": "unknown",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "136",
+    "freeEstimate": 37,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "161",
+    "freeEstimate": 56,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "210",
+    "freeEstimate": 38,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "630",
+    "freeEstimate": 86,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "679",
+    "freeEstimate": 9,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "026",
+    "freeEstimate": 192,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "177",
+    "freeEstimate": 46,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "098",
+    "freeEstimate": 26,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "116",
+    "freeEstimate": 36,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "215",
+    "freeEstimate": 37,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "228",
+    "freeEstimate": 40,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "555",
+    "freeEstimate": 0,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "707",
+    "freeEstimate": 0,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "713",
+    "freeEstimate": 0,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "714",
+    "freeEstimate": 0,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "785",
+    "freeEstimate": 20,
+    "confidence": "unknown",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "786",
+    "freeEstimate": 20,
+    "confidence": "unknown",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "787",
+    "freeEstimate": 20,
+    "confidence": "unknown",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  },
+  {
+    "code": "099",
+    "freeEstimate": 25,
+    "confidence": "reported",
+    "lastUpdate": "2026-12-19T13:14:28Z",
+    "source": "dusib"
+  }
+]

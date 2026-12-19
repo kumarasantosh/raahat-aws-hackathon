@@ -1,0 +1,18 @@
+digraph Raahat {
+ graph[bgcolor="#0b1426" pad=0.42 rankdir=LR nodesep=0.32 ranksep=0.5 fontname="Helvetica" label="RAAHAT    /    Simulated night on AWS" labelloc=t labeljust=l fontcolor="#ffb550" fontsize=24]
+ node[shape=box style="rounded,filled" fontname="Helvetica" fillcolor="#182d49" color="#385777" fontcolor="#f2f6ff" margin="0.18,0.13"]
+ edge[color="#8db8dc" arrowsize=0.72]
+ UI[label="Next.js on Amplify\nMapLibre control room" fillcolor="#67491f"]
+ rest[label="API Gateway\nHTTP"]
+ web[label="API Gateway\nWebSocket"]
+ parse[label="Strands Lambda\nBedrock Nova"]
+ api[label="Session API\nLambda"]
+ db[label="DynamoDB\nNights, plans, connections" fillcolor="#0e5556"]
+ tick[label="EventBridge\nChanges and clock"]
+ push[label="Push Lambda"]
+ plan[label="Planner Lambda\nCP-SAT + routing" fillcolor="#67491f"]
+ geo[label="Amazon Location\nOpen-Meteo"]
+ data[label="DUSIB ingest\nLambda"]
+ store[label="S3 snapshots"]
+ UI->rest; rest->{api parse}; api->{db tick}; tick->plan; plan->{geo db}; plan->push; push->web; web->UI[constraint=false];data->{db store};store->plan
+}

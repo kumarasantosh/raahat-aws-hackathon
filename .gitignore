@@ -8,3 +8,8 @@ __pycache__/
 .aws-sam/
 .pytest_cache/
 .DS_Store
+
+*.tsbuildinfo
+next-env.d.ts
+.ruff_cache/
+web/public/maplibre-*.mjs

@@ -58,13 +58,15 @@ def _dispatch(now, vans, reports, beds, shelters, travel, weather, prev, fast, f
     trip = []
     distances = []
 
-    def append(v, r, kind):
+    def append(v, r, kind, committed_eta=None):
         key = v.vanId
         s = assigned[r.rid]
         target = r if kind == "pickup" else s
         distances.append(1.35 * km(locations[key], target))
         elapsed[key] += minutes(locations[key], target) + 2
         locations[key] = target
+        if committed_eta:
+            elapsed[key] = ceil((committed_eta - now).total_seconds() / 60)
         eta = now + timedelta(minutes=elapsed[key])
         paths[key].stops.append(
             Stop(type=kind, ref=r.rid, eta=eta.isoformat(), people=r.fields.count)
@@ -87,7 +89,36 @@ def _dispatch(now, vans, reports, beds, shelters, travel, weather, prev, fast, f
                 f"Van {key} · stop {len(paths[key].stops)} · ETA {eta:%H:%M}. {s.name} ({confidence[s.code]}, {free[s.code]} free before reservation), {minutes(r, s)} min from pickup. Heuristic {scores[r.rid]:.2f} · {factors}."
             )
 
+    # Reserve the rest of trips already in progress. Recomputing travel
+    # from an interpolated position repeatedly charges handling time.
+    if prev:
+        index = {r.rid: r for r in rs}
+        sites = {s.code: s for s in ss}
+        for old in prev.routes:
+            for stop in old.stops:
+                v = onboard.get(stop.ref)
+                r = index.get(stop.ref)
+                s = sites.get(prev.assignments.get(stop.ref))
+                eta = datetime.fromisoformat(stop.eta)
+                if (
+                    stop.type == "drop"
+                    and v
+                    and v.vanId == old.vanId
+                    and r
+                    and s
+                    and not r.fields.unresponsive
+                    and r.status != "medical"
+                    and compatible(r, s)
+                    and free.get(s.code, 0) >= r.fields.count
+                    and now < eta <= end
+                    and elapsed[v.vanId] < (eta - now).total_seconds() / 60
+                ):
+                    assigned[r.rid] = s
+                    append(v, r, "drop", eta)
+                    free[s.code] -= r.fields.count
     for r in rs:
+        if r.rid in assigned:
+            continue
         if r.fields.unresponsive or r.status == "medical":
             reasons[r.rid] = "Call 102 / 112 now"
         elif r.rid in onboard:

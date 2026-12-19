@@ -66,6 +66,7 @@ def validate(body):
             "type": kind,
             "rid": identifier(body["rid"]),
             "vanId": identifier(body["vanId"]),
+            **({"code": identifier(body["code"])} if kind == "dropped" else {}),
         }
     raise ValueError
 
@@ -132,7 +133,7 @@ def request(event):
     if not meta:
         return reply(403, {"error": "Session unavailable"})
     if method == "GET" and not action:
-        if "latest" not in meta:
+        if not meta.get("latest", "").startswith(f"PLAN#{int(meta['revision']):06d}#"):
             return reply(202, {"pending": True})
         row = table().get_item(Key=key(night, meta["latest"]), ConsistentRead=True)[
             "Item"
