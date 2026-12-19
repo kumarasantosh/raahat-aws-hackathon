@@ -112,3 +112,37 @@ def test_full():
     p = plan(now, *args, None, 5)
     assert p.assignments and p.solveMs < 8000
     assert not check(p, *args)
+
+
+def test_routing_prefers_high_risk_before_cutoff():
+    now = N.replace(minute=54)
+    rs = [report(), report(1, wet=True)]
+    ss = [shelter()]
+    args = ([V], rs, estimate_beds(ss), ss)
+    p = plan(now, *args, lambda a, b: 1, 5, fast=True)
+    assert p.dropped == ["0"]
+    assert not check(p, *args)
+
+
+def test_review_merged_gender():
+    rs = [report(), report(gender="female")]
+    rs[1].rid = "2"
+    p = solve(rs, [shelter("women")])
+    assert p.assignments == {"0": "women"}
+
+
+def test_checker_detects_tampering():
+    rs = [report()]
+    ss = [shelter()]
+    p = solve(rs, ss)
+    p.routes[0].stops[0].people = 2
+    p.routes[0].stops[1].people = 2
+    assert check(p, [V], rs, estimate_beds(ss), ss)
+
+
+def test_onboard_gets_drop_only():
+    v = V.model_copy(update={"onboard": ["0"]})
+    r = report()
+    r.status = "picked"
+    p = solve([r], [shelter()], [v])
+    assert [stop.type for stop in p.routes[0].stops] == ["drop"]
