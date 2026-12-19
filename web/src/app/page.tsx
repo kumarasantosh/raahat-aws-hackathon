@@ -337,8 +337,8 @@ export default function Home() {
           </li>
         </ol>
         <p className="aside">
-          Amazon Bedrock reads free-text reports in Hindi, Hinglish or English
-          into fields an operator confirms. It never decides who goes where.
+          Local rules suggest fields from Hindi, Hinglish or English reports.
+          An operator checks the details before the planner assigns a van.
         </p>
       </Reveal>
 

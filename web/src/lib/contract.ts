@@ -83,6 +83,13 @@ export type Weather = {
 export type Snapshot1 = {
   [k: string]: string;
 } | null;
+export type Routing = string | null;
+export type Roads = {
+  [k: string]: number[][];
+} | null;
+export type Movement = {
+  [k: string]: number[][];
+} | null;
 export type Audit = {
   [k: string]: boolean | string[];
 } | null;
@@ -101,6 +108,9 @@ export interface Snapshot {
   seed: Seed;
   weather?: Weather;
   snapshot?: Snapshot1;
+  routing?: Routing;
+  roads?: Roads;
+  movement?: Movement;
   audit?: Audit;
 }
 export interface Shelter {

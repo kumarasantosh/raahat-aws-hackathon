@@ -20,7 +20,7 @@ def at(minute):
 
 
 @lru_cache(64)
-def history(seed, minute, encoded, temp):
+def history(seed, minute, encoded, temp, streets=False):
     if not minute:
         return [Van(**v) for v in read("vans")], {}, {}, None
     start = minute - 10
@@ -30,6 +30,7 @@ def history(seed, minute, encoded, temp):
             start,
             json.dumps([e for e in json.loads(encoded) if e["minute"] < start]),
             temp,
+            streets,
         )
     )
     shelters = [Shelter(**s) for s in read("shelters")]
@@ -37,12 +38,18 @@ def history(seed, minute, encoded, temp):
     reports, beds = inputs(seed, start, json.loads(encoded), shelters, done, used, temp)
     index = {r.rid: r for r in reports}
     crew(vans, reports, json.loads(encoded), start)
-    past = plan(at(start), vans, reports, beds, shelters, None, temp, prior, fast=True)
-    advance(vans, past, index, bycode, done, used, start, minute)
+    road = None
+    if streets:
+        from backend.streets import Roads
+
+        road = Roads(seed)
+        road.prepare([*vans, *reports, *shelters])
+    past = plan(at(start), vans, reports, beds, shelters, road, temp, prior, fast=True)
+    advance(vans, past, index, bycode, done, used, start, minute, road)
     return vans, done, used, past
 
 
-def advance(vans, past, index, bycode, done, used, start, minute):
+def advance(vans, past, index, bycode, done, used, start, minute, router=None):
     for route in past.routes:
         van = next(v for v in vans if v.vanId == route.vanId)
         depart = at(start)
@@ -52,6 +59,9 @@ def advance(vans, past, index, bycode, done, used, start, minute):
             eta = datetime.fromisoformat(stop.eta)
             if eta > at(minute):
                 fraction = (at(minute) - depart) / (eta - depart)
+                if router is not None:
+                    van.lng, van.lat = router.position(van, target, fraction)
+                    break
                 van.lat += (target.lat - van.lat) * fraction
                 van.lng += (target.lng - van.lng) * fraction
                 break
@@ -161,14 +171,18 @@ def snapshot(seed, minute, events, travel=None, temp=5, shelters=None):
             minute // 10 * 10,
             json.dumps([e for e in events if e["minute"] < minute // 10 * 10]),
             temp,
+            hasattr(travel, "prepare"),
         )
     )
     start = minute // 10 * 10
     if start != minute:
         previous, priorbeds = inputs(seed, start, events, shelters, done, used, temp)
         crew(vans, previous, events, start)
+        road = travel if hasattr(travel, "prepare") else None
+        if road:
+            road.prepare([*vans, *previous, *shelters])
         prior = plan(
-            at(start), vans, previous, priorbeds, shelters, None, temp, prior, fast=True
+            at(start), vans, previous, priorbeds, shelters, road, temp, prior, fast=True
         )
         advance(
             vans,
@@ -179,9 +193,12 @@ def snapshot(seed, minute, events, travel=None, temp=5, shelters=None):
             used,
             start,
             minute,
+            travel if hasattr(travel, "position") else None,
         )
     reports, beds = inputs(seed, minute, events, shelters, done, used, temp)
     crew(vans, reports, events, minute)
+    if hasattr(travel, "prepare"):
+        travel.prepare([*vans, *reports, *shelters])
     args = now, vans, reports, beds, shelters, travel
     p = plan(*args, temp, prior, fast=True)
     base = baseline(*args)

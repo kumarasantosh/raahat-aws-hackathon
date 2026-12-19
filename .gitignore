@@ -16,3 +16,6 @@ web/public/maplibre-*.mjs
 .handoff/
 video/voiceover.m4a
 video/out/
+
+.stage.*/
+video/clips/

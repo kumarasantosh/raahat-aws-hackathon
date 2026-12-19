@@ -36,11 +36,7 @@ def run(seed, at, events, shelters=None):
     from engine import snapshot
     from planner.weights import compatible, km
 
-    now = (
-        weather(int(time.time()) // 900)
-        if os.getenv("LIVE_WEATHER", "1") == "1"
-        else None
-    )
+    now = weather(int(time.time()) // 900) if os.getenv("LIVE_WEATHER", "1") == "1" else None
     args = {
         "seed": seed,
         "minute": at,
@@ -79,6 +75,14 @@ def run(seed, at, events, shelters=None):
 
 
 def handler(event, context):
+    if os.getenv("AWS_SAM_LOCAL") == "true" and event.get("localPreview") is True:
+        from engine import snapshot
+        state = snapshot(int(event["seed"]), int(event["minute"]), [])
+        plan = state["plan"]
+        return {"mode": "simulated", "seed": state["seed"], "minute": state["minute"],
+                "vans": len(state["vans"]), "reports": len(state["reports"]),
+                "assignments": len(plan["assignments"]), "solveMs": plan["solveMs"],
+                "firstRoute": next((r for r in plan["routes"] if r["stops"]), None)}
     night = event["detail"]["nightId"]
     db = table()
     meta = db.get_item(Key=key(night), ConsistentRead=True).get("Item")

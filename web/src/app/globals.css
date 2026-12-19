@@ -2119,8 +2119,7 @@ form > .outline:hover {
 }
 /* primary action stays within thumb reach on phones */
 @media (max-width: 640px) {
-  .phone > .primary,
-  .phone form > .primary {
+  .phone > .primary {
     position: sticky;
     bottom: 14px;
     z-index: 5;
@@ -2231,3 +2230,11 @@ form > .outline:hover {
 .info .audit.bad {
   color: var(--red);
 }
+
+.board .info .audit {color:#72e3ba}
+.board .info .audit.bad {color:#ff9298}
+.board .info {max-width:96%;white-space:normal;flex-wrap:wrap;justify-content:center}
+@media(max-width:680px){.board .info{font-size:10px;padding:6px;gap:3px;width:max-content;max-width:85%}}
+
+.phone form p.muted,.phone form p[role="status"],.phone>p.muted {color:#b8bdc8}
+.phone form > .primary {position:static}

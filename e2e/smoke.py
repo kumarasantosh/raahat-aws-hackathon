@@ -3,7 +3,7 @@
 import os
 from playwright.sync_api import sync_playwright, expect
 
-base = os.getenv("APP_URL", "http://127.0.0.1:8080")
+base = os.getenv("APP_URL", "http://127.0.0.1:8085")
 with sync_playwright() as p:
     browser = p.chromium.launch(args=["--enable-unsafe-swiftshader"])
     page = browser.new_page(viewport={"width": 1440, "height": 900})
@@ -35,8 +35,8 @@ with sync_playwright() as p:
     page.get_by_text("Van crew", exact=True).wait_for()
     page.goto(base + "/report/")
     page.locator("textarea").fill("Kashmere Gate ISBT test")
-    page.get_by_text("Extract fields with Bedrock").click()
-    expect(page.get_by_text("AI unavailable", exact=False)).to_be_visible()
+    page.get_by_text("Extract fields").click()
+    expect(page.get_by_text("Local rules", exact=False)).to_be_visible()
     page.get_by_text("Unresponsive", exact=False).click()
     page.get_by_text("Confirm simulated report").click()
     expect(

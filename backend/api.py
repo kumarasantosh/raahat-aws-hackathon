@@ -1,6 +1,7 @@
 import gzip
 import json
 import re
+import os
 import secrets
 import time
 import uuid
@@ -97,6 +98,9 @@ def request(event):
     method = event["requestContext"]["http"]["method"]
     now = int(time.time())
     if path == "/snapshot" and method == "GET":
+        # SAM's offline demonstration uses the published, bundled snapshot.
+        if os.getenv("AWS_SAM_LOCAL") == "true":
+            return reply(200, json.loads(Path("data/snapshot.json").read_text()))
         data = table().get_item(Key={"PK": "DATA", "SK": "META"}).get("Item")
         return reply(
             200,

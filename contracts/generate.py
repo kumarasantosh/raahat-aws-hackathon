@@ -20,6 +20,9 @@ class Snapshot(BaseModel):
     seed: int
     weather: dict[str, float | str] | None = None
     snapshot: dict[str, str] | None = None
+    routing: str | None = None
+    roads: dict[str,list[list[float]]] | None = None
+    movement: dict[str,list[list[float]]] | None = None
     audit: dict[str, bool | list[str]] | None = None
 
 

@@ -31,3 +31,9 @@ Across [20 simulated nights](bench/results.md), Raahat left **39% fewer people u
 **Tested locally with AWS SAM CLI.** The API Lambda returned a snapshot of 383 shelters. The containerized planner Lambda processed 69 simulated reports and assigned 54 in the 1:40 AM replay.
 
 The [SAM template](template.yaml) defines API Gateway for dashboard requests and WebSocket updates, DynamoDB for dispatch state, S3 for shelter snapshots and EventBridge for replanning. Cloud deployment remains unverified.
+
+## Enhanced local preview
+
+Open **run.command** on the prepared Mac or follow the [local routing and test guide](docs/local-roads.md). The enhanced app runs at http://127.0.0.1:8085/. It uses editable rule-based report suggestions, current Delhi weather, a local OSRM street network, moving vans and a per-plan audit. The fixed benchmark and local SAM invocation use separate reproducible settings.
+
+On Apple Silicon, run `./Verify.command` with AWS SAM CLI, Docker CLI and Colima installed to invoke the snapshot and planner locally.

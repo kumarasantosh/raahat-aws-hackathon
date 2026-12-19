@@ -6,12 +6,20 @@ import { MapPin } from "lucide-react";
 const key = process.env.NEXT_PUBLIC_MAP_KEY;
 type Props = {
   d: Snapshot;
+  playback?: number;
   focus: string;
   onPick: (id: string) => void;
   pin?: number[];
   onPin?: (p: number[]) => void;
 };
-export default function City({ d, focus, onPick, pin, onPin }: Props) {
+export default function City({
+  d,
+  playback = 0,
+  focus,
+  onPick,
+  pin,
+  onPin,
+}: Props) {
   const node = useRef<HTMLDivElement>(null),
     [map, set] = useState<GL>(),
     [err, error] = useState(false),
@@ -64,6 +72,48 @@ export default function City({ d, focus, onPick, pin, onPin }: Props) {
     if (!map) return;
     let disposed = false;
     const markers: Marker[] = [];
+    const frames = new Set<number>();
+    function animate(marker: Marker, path: number[][]) {
+      if (
+        !playback ||
+        path.length < 2 ||
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      )
+        return;
+      const dist = [0];
+      for (let i = 1; i < path.length; i++)
+        dist.push(
+          dist[i - 1] +
+            Math.hypot(
+              0.88 * (path[i][0] - path[i - 1][0]),
+              path[i][1] - path[i - 1][1],
+            ),
+        );
+      const total = dist[dist.length - 1];
+      if (!total) return;
+      const start = performance.now();
+      let i = 1,
+        frame = 0;
+      function tick(t: number) {
+        frames.delete(frame);
+        if (disposed) return;
+        const fraction = Math.min(
+          1,
+          Math.max(0, ((t - start) * playback) / 60000),
+        );
+        const position = fraction * total;
+        while (i < path.length - 1 && dist[i] <= position) i++;
+        const f = (position - dist[i - 1]) / (dist[i] - dist[i - 1] || 1);
+        const a = path[i - 1],
+          b = path[i];
+        marker.setLngLat([a[0] + f * (b[0] - a[0]), a[1] + f * (b[1] - a[1])]);
+        if (fraction < 1) {
+          frame = requestAnimationFrame(tick);
+          frames.add(frame);
+        }
+      }
+      tick(start);
+    }
     import("maplibre-gl").then((gl) => {
       if (disposed) return;
       const points = new Map<string, [number, number]>();
@@ -88,9 +138,12 @@ export default function City({ d, focus, onPick, pin, onPin }: Props) {
           e.stopPropagation();
           onPick(id);
         };
-        markers.push(
-          new gl.Marker({ element: el }).setLngLat([lng, lat]).addTo(map!),
-        );
+        const marker = new gl.Marker({ element: el })
+          .setLngLat([lng, lat])
+          .addTo(map!);
+        markers.push(marker);
+        if (cls === "vehicle" && d.movement?.[label])
+          animate(marker, d.movement[label]);
       }
       if (pin) mark("pin", pin[0], pin[1], "medical", "+", "Report location");
       else {
@@ -149,7 +202,7 @@ export default function City({ d, focus, onPick, pin, onPin }: Props) {
             properties: {},
             geometry: {
               type: "LineString",
-              coordinates: [
+              coordinates: d.roads?.[route.vanId] ?? [
                 points.get("v" + route.vanId)!,
                 ...route.stops
                   .slice(0, selected ? undefined : 2)
@@ -175,9 +228,10 @@ export default function City({ d, focus, onPick, pin, onPin }: Props) {
     });
     return () => {
       disposed = true;
+      frames.forEach((id) => cancelAnimationFrame(id));
       markers.forEach((m) => m.remove());
     };
-  }, [map, d, focus, pin]);
+  }, [map, d, focus, pin, playback]);
   return (
     <div className="city">
       <div ref={node} className="absolute inset-0" />

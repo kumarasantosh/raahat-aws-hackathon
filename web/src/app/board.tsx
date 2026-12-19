@@ -148,9 +148,13 @@ function ReportForm({
       const r = await call("/parse", s, { text, nightId: s.nightId });
       edit(r.fields);
       tell(
-        Math.round(r.confidence * 100) +
-          "% confidence · " +
-          r.sourceQuotes.join(" · "),
+        r.provider === "local-rules"
+          ? "Local rules · Review all fields · " +
+              (r.sourceQuotes.join(" · ") || "No matches")
+          : "Bedrock · " +
+              Math.round(r.confidence * 100) +
+              "% confidence · " +
+              r.sourceQuotes.join(" · "),
       );
     } catch {
       tell("AI unavailable, fill fields by hand");
@@ -180,7 +184,7 @@ function ReportForm({
         disabled={!text.trim()}
         onClick={extract}
       >
-        Extract fields with Bedrock
+        Extract fields
       </button>
       <p role="status">{notice}</p>
       <div className="bar">
@@ -400,9 +404,22 @@ export default function Board({ mode }: { mode: string }) {
               })}{" "}
               IST
             </div>
-            <span className="flexrow temp">
+            <span
+              className="flexrow temp"
+              title={
+                d.weather
+                  ? "Open-Meteo · Delhi · " +
+                    d.weather.time +
+                    " IST · Air " +
+                    d.weather.temperature_2m +
+                    "°C · Wind " +
+                    d.weather.wind_speed_10m +
+                    " km/h"
+                  : "Weather unavailable or disabled. Using scenario temperature."
+              }
+            >
               <Thermometer size={17} />
-              {d.temp}°C {d.weather ? "feels like" : "assumed"}
+              {d.temp}°C {d.weather ? "feels like · Open-Meteo" : "assumed"}
             </span>
             <a href="/report/" className="primary">
               <Plus size={17} />
@@ -542,19 +559,37 @@ export default function Board({ mode }: { mode: string }) {
                 })}
             </aside>
             <div className="mapzone">
-              <City d={d} focus={focus} onPick={pick} />
+              <City
+                d={d}
+                playback={playing ? speed : 0}
+                focus={focus}
+                onPick={pick}
+              />
               <div className="info">
                 <span>{d.completed} sheltered</span> · {d.plan.solveMs} ms ·{" "}
-                {d.approx ? "Approx. travel" : "Road matrix"} ·{" "}
-                {d.audit?.ok === false ? (
+                <span title="Local OSRM uses OpenStreetMap streets and typical driving speeds. Shelter pins are approximate area centers.">
+                  {d.routing === "osrm"
+                    ? "OSRM streets"
+                    : d.routing === "mixed"
+                      ? "Mixed estimates"
+                      : d.approx
+                        ? "Approx. travel"
+                        : "Road matrix"}
+                </span>{" "}
+                ·{" "}
+                {d.audit?.ok === true ? (
                   <b
-                    className="audit bad"
-                    title={(d.audit.errors as string[]).join("; ")}
+                    className="audit"
+                    title="Checked seats, bed eligibility, pickups, drops and cutoff"
                   >
+                    ✓ Plan audited
+                  </b>
+                ) : d.audit?.ok === false ? (
+                  <b className="audit bad" title={String(d.audit.errors)}>
                     Audit failed
                   </b>
                 ) : (
-                  <b className="audit">✓ Plan audited</b>
+                  <b>Audit unavailable</b>
                 )}
               </div>
               <AnimatePresence>

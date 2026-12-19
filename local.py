@@ -6,6 +6,9 @@ LOCATION_REGION, ALLOWED_ORIGIN.
 """
 
 import os
+import time
+from backend.adapters import weather
+from backend.streets import replay
 from hashlib import sha256
 from secrets import compare_digest, token_urlsafe
 from threading import Lock
@@ -74,7 +77,9 @@ def parse(body: dict, authorization: str = Header("")):
     if not isinstance(text, str) or not 1 <= len(text.strip()) <= 1000:
         raise HTTPException(400, "Invalid report")
     if not os.getenv("NOVA_PROFILE"):
-        raise HTTPException(503, "AI unavailable, fill fields by hand")
+        from backend.local_extract import extract
+
+        return extract(text)
     try:
         from backend.parse_report import extract
 
@@ -97,7 +102,8 @@ def update(night: str, action: str, body: dict, authorization: str = Header(""))
             s["events"].append({**evt, "minute": s["minute"]})
         else:
             raise HTTPException(404)
-        s.pop("result", None)
+        if "result" in s:
+            s["previous"] = s.pop("result")
     return {"pending": True}
 
 
@@ -106,7 +112,19 @@ def get(night: str, authorization: str = Header("")):
     s = state(night, authorization)
     with s["lock"]:
         if "result" not in s:
-            s["result"] = run(s["seed"], s["minute"], s["events"])
+            if os.getenv("USE_ROUTES") == "1":
+                s["result"] = run(s["seed"], s["minute"], s["events"])
+            else:
+                current = (
+                    weather(int(time.time()) // 900)
+                    if os.getenv("LIVE_WEATHER", "1") == "1"
+                    else None
+                )
+                temp = current["apparent_temperature"] if current else 5
+                s["result"] = replay(
+                    s["seed"], s["minute"], s["events"], temp, s.pop("previous", None)
+                )
+                s["result"]["weather"] = current
         return s["result"]
 
 
