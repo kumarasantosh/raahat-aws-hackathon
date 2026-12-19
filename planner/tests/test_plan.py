@@ -1,6 +1,7 @@
 from datetime import datetime, timedelta
-from contracts.schema import Van, Shelter, Report
-from planner import plan, baseline, check, risk, estimate_beds, dedup
+
+from contracts.schema import Report, Shelter, Van
+from planner import baseline, check, dedup, estimate_beds, plan, risk
 
 N = datetime.fromisoformat("2026-12-20T03:40:00+05:30")
 V = Van(vanId="v", cluster="old", agency="a", lat=28.6, lng=77.2, status="idle")
