@@ -1,0 +1,132 @@
+[
+  {
+    "vanId": "V01",
+    "cluster": "Cluster-3",
+    "agency": "Sadik Massih Medical Social Servant Society",
+    "capacity": 6,
+    "lat": 28.65,
+    "lng": 77.204,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V02",
+    "cluster": "Cluster-4",
+    "agency": "Jyoti Samajik Sewa Sanstha",
+    "capacity": 6,
+    "lat": 28.674,
+    "lng": 77.209,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V03",
+    "cluster": "Cluster-5",
+    "agency": "Jyoti Samajik Sewa Sanstha",
+    "capacity": 6,
+    "lat": 28.678,
+    "lng": 77.206,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V04",
+    "cluster": "Cluster-6",
+    "agency": "Safe Approach For Nascent Termination of Social Hazard",
+    "capacity": 6,
+    "lat": 28.605,
+    "lng": 77.047,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V05",
+    "cluster": "Cluster-7",
+    "agency": "Safe Approach For Nascent Termination of Social Hazard",
+    "capacity": 6,
+    "lat": 28.655,
+    "lng": 77.125,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V06",
+    "cluster": "Cluster-9",
+    "agency": "Sadik Massih Medical Social Servant Society",
+    "capacity": 6,
+    "lat": 28.662,
+    "lng": 77.239,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V07",
+    "cluster": "Cluster-10",
+    "agency": "Rachna Women\u2019s Development Association",
+    "capacity": 6,
+    "lat": 28.685,
+    "lng": 77.29,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V08",
+    "cluster": "Cluster-11",
+    "agency": "Rachna Women\u2019s Development Association",
+    "capacity": 6,
+    "lat": 28.644,
+    "lng": 77.225,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V09",
+    "cluster": "Cluster-12",
+    "agency": "Maa Astha Samajik Vikas Sewa Sansthan",
+    "capacity": 6,
+    "lat": 28.666,
+    "lng": 77.229,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V10",
+    "cluster": "Cluster-13",
+    "agency": "SPYM",
+    "capacity": 6,
+    "lat": 28.591,
+    "lng": 77.242,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V11",
+    "cluster": "Cluster-14",
+    "agency": "SPYM",
+    "capacity": 6,
+    "lat": 28.516,
+    "lng": 77.238,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V12",
+    "cluster": "Cluster-15",
+    "agency": "Janpahal",
+    "capacity": 6,
+    "lat": 28.579,
+    "lng": 77.263,
+    "status": "idle",
+    "onboard": []
+  },
+  {
+    "vanId": "V13",
+    "cluster": "Cluster-16",
+    "agency": "Maa Astha Samajik Vikas Sewa Sansthan",
+    "capacity": 6,
+    "lat": 28.718,
+    "lng": 77.172,
+    "status": "idle",
+    "onboard": []
+  }
+]
