@@ -1,0 +1,302 @@
+[
+  {
+    "seed": 1,
+    "raahat": {
+      "highRiskReached": 20,
+      "medianMinutesToShelter": 30.42,
+      "unreachedBefore4am": 20,
+      "vanKm": 892.47
+    },
+    "baseline": {
+      "highRiskReached": 19,
+      "medianMinutesToShelter": 38.5,
+      "unreachedBefore4am": 38,
+      "vanKm": 1189.67
+    }
+  },
+  {
+    "seed": 2,
+    "raahat": {
+      "highRiskReached": 34,
+      "medianMinutesToShelter": 36.06,
+      "unreachedBefore4am": 17,
+      "vanKm": 922.28
+    },
+    "baseline": {
+      "highRiskReached": 29,
+      "medianMinutesToShelter": 52.17,
+      "unreachedBefore4am": 36,
+      "vanKm": 1324.69
+    }
+  },
+  {
+    "seed": 3,
+    "raahat": {
+      "highRiskReached": 20,
+      "medianMinutesToShelter": 37.79,
+      "unreachedBefore4am": 23,
+      "vanKm": 905.3
+    },
+    "baseline": {
+      "highRiskReached": 17,
+      "medianMinutesToShelter": 56.31,
+      "unreachedBefore4am": 47,
+      "vanKm": 1182.2
+    }
+  },
+  {
+    "seed": 4,
+    "raahat": {
+      "highRiskReached": 44,
+      "medianMinutesToShelter": 34.18,
+      "unreachedBefore4am": 24,
+      "vanKm": 725.73
+    },
+    "baseline": {
+      "highRiskReached": 44,
+      "medianMinutesToShelter": 38.92,
+      "unreachedBefore4am": 31,
+      "vanKm": 1045.32
+    }
+  },
+  {
+    "seed": 5,
+    "raahat": {
+      "highRiskReached": 24,
+      "medianMinutesToShelter": 51.97,
+      "unreachedBefore4am": 26,
+      "vanKm": 1117.63
+    },
+    "baseline": {
+      "highRiskReached": 19,
+      "medianMinutesToShelter": 43.33,
+      "unreachedBefore4am": 34,
+      "vanKm": 1214.29
+    }
+  },
+  {
+    "seed": 6,
+    "raahat": {
+      "highRiskReached": 22,
+      "medianMinutesToShelter": 27.27,
+      "unreachedBefore4am": 3,
+      "vanKm": 607.41
+    },
+    "baseline": {
+      "highRiskReached": 22,
+      "medianMinutesToShelter": 26.13,
+      "unreachedBefore4am": 5,
+      "vanKm": 779.18
+    }
+  },
+  {
+    "seed": 7,
+    "raahat": {
+      "highRiskReached": 29,
+      "medianMinutesToShelter": 53.6,
+      "unreachedBefore4am": 19,
+      "vanKm": 1064.14
+    },
+    "baseline": {
+      "highRiskReached": 29,
+      "medianMinutesToShelter": 54.64,
+      "unreachedBefore4am": 30,
+      "vanKm": 1343.6
+    }
+  },
+  {
+    "seed": 8,
+    "raahat": {
+      "highRiskReached": 22,
+      "medianMinutesToShelter": 40.73,
+      "unreachedBefore4am": 22,
+      "vanKm": 874.25
+    },
+    "baseline": {
+      "highRiskReached": 22,
+      "medianMinutesToShelter": 51.42,
+      "unreachedBefore4am": 36,
+      "vanKm": 1237.28
+    }
+  },
+  {
+    "seed": 9,
+    "raahat": {
+      "highRiskReached": 35,
+      "medianMinutesToShelter": 49.24,
+      "unreachedBefore4am": 15,
+      "vanKm": 967.08
+    },
+    "baseline": {
+      "highRiskReached": 35,
+      "medianMinutesToShelter": 39.87,
+      "unreachedBefore4am": 20,
+      "vanKm": 1235.5
+    }
+  },
+  {
+    "seed": 10,
+    "raahat": {
+      "highRiskReached": 32,
+      "medianMinutesToShelter": 42.95,
+      "unreachedBefore4am": 19,
+      "vanKm": 1036.36
+    },
+    "baseline": {
+      "highRiskReached": 30,
+      "medianMinutesToShelter": 48.47,
+      "unreachedBefore4am": 30,
+      "vanKm": 1279.83
+    }
+  },
+  {
+    "seed": 11,
+    "raahat": {
+      "highRiskReached": 35,
+      "medianMinutesToShelter": 42.33,
+      "unreachedBefore4am": 27,
+      "vanKm": 1054.8
+    },
+    "baseline": {
+      "highRiskReached": 32,
+      "medianMinutesToShelter": 67.27,
+      "unreachedBefore4am": 46,
+      "vanKm": 1478.86
+    }
+  },
+  {
+    "seed": 12,
+    "raahat": {
+      "highRiskReached": 25,
+      "medianMinutesToShelter": 45.27,
+      "unreachedBefore4am": 32,
+      "vanKm": 1068.9
+    },
+    "baseline": {
+      "highRiskReached": 27,
+      "medianMinutesToShelter": 34.88,
+      "unreachedBefore4am": 32,
+      "vanKm": 1228.99
+    }
+  },
+  {
+    "seed": 13,
+    "raahat": {
+      "highRiskReached": 33,
+      "medianMinutesToShelter": 56.68,
+      "unreachedBefore4am": 18,
+      "vanKm": 1259.38
+    },
+    "baseline": {
+      "highRiskReached": 29,
+      "medianMinutesToShelter": 68.63,
+      "unreachedBefore4am": 38,
+      "vanKm": 1507.66
+    }
+  },
+  {
+    "seed": 14,
+    "raahat": {
+      "highRiskReached": 17,
+      "medianMinutesToShelter": 21.62,
+      "unreachedBefore4am": 11,
+      "vanKm": 551.17
+    },
+    "baseline": {
+      "highRiskReached": 17,
+      "medianMinutesToShelter": 20.67,
+      "unreachedBefore4am": 17,
+      "vanKm": 678.67
+    }
+  },
+  {
+    "seed": 15,
+    "raahat": {
+      "highRiskReached": 35,
+      "medianMinutesToShelter": 35.18,
+      "unreachedBefore4am": 31,
+      "vanKm": 824.24
+    },
+    "baseline": {
+      "highRiskReached": 30,
+      "medianMinutesToShelter": 31.03,
+      "unreachedBefore4am": 43,
+      "vanKm": 957.04
+    }
+  },
+  {
+    "seed": 16,
+    "raahat": {
+      "highRiskReached": 26,
+      "medianMinutesToShelter": 32.17,
+      "unreachedBefore4am": 18,
+      "vanKm": 943.68
+    },
+    "baseline": {
+      "highRiskReached": 24,
+      "medianMinutesToShelter": 35.63,
+      "unreachedBefore4am": 25,
+      "vanKm": 1217.31
+    }
+  },
+  {
+    "seed": 17,
+    "raahat": {
+      "highRiskReached": 25,
+      "medianMinutesToShelter": 25.69,
+      "unreachedBefore4am": 9,
+      "vanKm": 677.89
+    },
+    "baseline": {
+      "highRiskReached": 26,
+      "medianMinutesToShelter": 30.22,
+      "unreachedBefore4am": 11,
+      "vanKm": 1007.78
+    }
+  },
+  {
+    "seed": 18,
+    "raahat": {
+      "highRiskReached": 24,
+      "medianMinutesToShelter": 47.63,
+      "unreachedBefore4am": 15,
+      "vanKm": 1112.39
+    },
+    "baseline": {
+      "highRiskReached": 20,
+      "medianMinutesToShelter": 66.23,
+      "unreachedBefore4am": 46,
+      "vanKm": 1469.69
+    }
+  },
+  {
+    "seed": 19,
+    "raahat": {
+      "highRiskReached": 21,
+      "medianMinutesToShelter": 30.82,
+      "unreachedBefore4am": 12,
+      "vanKm": 782.08
+    },
+    "baseline": {
+      "highRiskReached": 18,
+      "medianMinutesToShelter": 46.12,
+      "unreachedBefore4am": 33,
+      "vanKm": 1258.11
+    }
+  },
+  {
+    "seed": 20,
+    "raahat": {
+      "highRiskReached": 33,
+      "medianMinutesToShelter": 43.43,
+      "unreachedBefore4am": 19,
+      "vanKm": 1037.06
+    },
+    "baseline": {
+      "highRiskReached": 32,
+      "medianMinutesToShelter": 43.83,
+      "unreachedBefore4am": 26,
+      "vanKm": 1256.54
+    }
+  }
+]
