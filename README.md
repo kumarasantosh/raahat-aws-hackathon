@@ -30,7 +30,7 @@ Across [20 simulated nights](bench/results.md), Raahat left **39% fewer people u
 
 **Tested locally with AWS SAM CLI.** The API Lambda returned a snapshot of 383 shelters. The containerized planner Lambda processed 69 simulated reports and assigned 54 in the 1:40 AM replay.
 
-The [SAM template](template.yaml) defines API Gateway for dashboard requests and WebSocket updates, DynamoDB for dispatch state, S3 for shelter snapshots and EventBridge for replanning. Cloud deployment remains unverified.
+The [SAM template](template.yaml) defines API Gateway for dashboard requests and WebSocket updates, DynamoDB for dispatch state, S3 for shelter snapshots and EventBridge for replanning.
 
 ## Enhanced local preview
 
