@@ -1565,9 +1565,9 @@
       "general"
     ],
     "capacity": 50,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.597,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": 20,
     "reportedLastNight": true
   },
@@ -1831,9 +1831,9 @@
       "general"
     ],
     "capacity": 50,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.685,
+    "lng": 77.29,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": 18,
     "reportedLastNight": true
   },
@@ -1958,9 +1958,9 @@
       "general"
     ],
     "capacity": 50,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.683,
+    "lng": 77.32,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": 18,
     "reportedLastNight": true
   },
@@ -2043,9 +2043,9 @@
       "hospital_adjacent"
     ],
     "capacity": 50,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.728,
+    "lng": 77.151,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": 9,
     "reportedLastNight": true
   },
@@ -2212,9 +2212,9 @@
       "general"
     ],
     "capacity": 50,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": 10,
     "reportedLastNight": true
   },
@@ -3219,9 +3219,9 @@
       "general"
     ],
     "capacity": 20,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.556,
+    "lng": 77.25,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": 19,
     "reportedLastNight": true
   },
@@ -3247,9 +3247,9 @@
       "general"
     ],
     "capacity": 20,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.597,
+    "lng": 77.298,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": 15,
     "reportedLastNight": true
   },
@@ -3798,9 +3798,9 @@
       "general"
     ],
     "capacity": 20,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.556,
+    "lng": 77.25,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": 17,
     "reportedLastNight": true
   },
@@ -4465,9 +4465,9 @@
       "general"
     ],
     "capacity": 20,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": null,
     "reportedLastNight": false
   },
@@ -4479,9 +4479,9 @@
       "general"
     ],
     "capacity": 20,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": null,
     "reportedLastNight": false
   },
@@ -4493,9 +4493,9 @@
       "general"
     ],
     "capacity": 20,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.662,
+    "lng": 77.239,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": null,
     "reportedLastNight": false
   },
@@ -5385,9 +5385,9 @@
       "general"
     ],
     "capacity": 25,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.558,
+    "lng": 77.205,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": null,
     "reportedLastNight": false
   },
@@ -5399,9 +5399,9 @@
       "general"
     ],
     "capacity": 35,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.563,
+    "lng": 77.195,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": null,
     "reportedLastNight": false
   },
@@ -5413,9 +5413,9 @@
       "general"
     ],
     "capacity": 40,
-    "lat": null,
-    "lng": null,
-    "geocodeConfidence": null,
+    "lat": 28.561,
+    "lng": 77.213,
+    "geocodeConfidence": 0.2,
     "lastNightOccupancy": null,
     "reportedLastNight": false
   },

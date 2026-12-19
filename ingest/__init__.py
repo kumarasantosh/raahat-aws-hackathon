@@ -37,12 +37,12 @@ def tags(name):
 
 
 def totals(rows):
-    return dict(
-        locations=len(rows),
-        capacity=sum(s.capacity for s in rows),
-        occupied=sum(s.lastNightOccupancy or 0 for s in rows),
-        reporting=sum(s.reportedLastNight for s in rows),
-    )
+    return {
+        "locations": len(rows),
+        "capacity": sum(s.capacity for s in rows),
+        "occupied": sum(s.lastNightOccupancy or 0 for s in rows),
+        "reporting": sum(s.reportedLastNight for s in rows),
+    }
 
 
 def parse(html, updated=None):
