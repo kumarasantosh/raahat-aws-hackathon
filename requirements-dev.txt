@@ -1,6 +1,6 @@
 -r requirements.txt
 pytest
 httpx
-moto[dynamodb,s3,events]
+moto[dynamodb,s3,events,secretsmanager]
 playwright
 ruff

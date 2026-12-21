@@ -57,6 +57,7 @@ def matrix(points, slot):
 class Travel:
     def __init__(self, points):
         self.approx = False
+        self.used_matrix = False
         try:
             self.times = matrix(
                 tuple(sorted(set(points)))[:400], int(time.time()) // 600
@@ -73,6 +74,7 @@ class Travel:
 
         key = (point(a), point(b))
         if key in self.times:
+            self.used_matrix = True
             return self.times[key]
         self.approx = True
         return km(a, b) * 1.35 * 60 / 25

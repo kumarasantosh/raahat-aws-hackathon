@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Raahat · Delhi dispatch</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <strong>राहत &nbsp; Raahat</strong
+      ><span>DELHI &nbsp; / &nbsp; NIGHT DISPATCH</span>
+    </header>
+    <main>
+      <form id="login">
+        <h1>Operator access</h1>
+        <label
+          >Shift access key<input
+            name="key"
+            type="password"
+            required
+            autocomplete="off" /></label
+        ><button>Open control room</button>
+      </form>
+      <p id="notice" role="status"></p>
+      <div id="room" hidden>
+        <nav>
+          <b id="shift"></b><button id="refresh">Refresh</button
+          ><button id="exit">Lock</button>
+        </nav>
+        <div class="grid">
+          <section>
+            <h2>Record an update</h2>
+            <form id="entry" autocomplete="off">
+              <label
+                >Record type<select name="kind">
+                  <option value="reports">Pickup report</option>
+                  <option value="vans">Available van</option>
+                  <option value="shelters">Shelter availability</option>
+                </select></label
+              >
+              <label
+                >Reference ID<input
+                  name="id"
+                  pattern="[A-Za-z0-9_-]{1,32}"
+                  placeholder="Unique ID without personal details"
+                  required
+              /></label>
+              <div class="pair">
+                <label
+                  >Latitude<input
+                    type="number"
+                    name="lat"
+                    step="any"
+                    min="28"
+                    max="29.2"
+                    required /></label
+                ><label
+                  >Longitude<input
+                    type="number"
+                    name="lng"
+                    step="any"
+                    min="76.5"
+                    max="77.8"
+                    required
+                /></label>
+              </div>
+              <div id="details">
+                <div id="nova" hidden>
+                  <label
+                    >De-identified call notes<textarea
+                      maxlength="1000"
+                      name="text"
+                    ></textarea></label
+                  ><button type="button" id="extract">
+                    Suggest fields with Amazon Bedrock
+                  </button>
+                </div>
+                <div class="pair">
+                  <label
+                    >Age group<select name="ageGroup">
+                      <option>unknown</option>
+                      <option>child</option>
+                      <option>adult</option>
+                      <option>elderly</option>
+                    </select></label
+                  >
+                  <label
+                    >Gender<select name="gender">
+                      <option>unknown</option>
+                      <option>female</option>
+                      <option>male</option>
+                    </select></label
+                  >
+                </div>
+                <label
+                  >People<input
+                    name="count"
+                    type="number"
+                    min="1"
+                    max="100"
+                    value="1"
+                    required
+                /></label>
+                <label
+                  ><input type="checkbox" name="noBlanket" /> No blanket</label
+                >
+                <label><input type="checkbox" name="wet" /> Wet clothing</label>
+                <label
+                  ><input type="checkbox" name="unresponsive" /> Unresponsive ·
+                  escalate immediately</label
+                >
+              </div>
+              <label id="category" hidden
+                >Shelter type<select name="tag">
+                  <option>general</option>
+                  <option>women</option>
+                  <option>children</option>
+                  <option>family</option>
+                </select></label
+              >
+              <label id="available" hidden
+                >Confirmed free seats or beds<input
+                  type="number"
+                  min="0"
+                  max="10000"
+                  name="available"
+              /></label>
+              <button>Save verified record</button>
+            </form>
+          </section>
+          <div>
+            <section>
+              <h2>Shift register</h2>
+              <p>
+                Reconfirm seats and beds every 30 minutes. Reuse a van or
+                shelter ID to update availability.
+              </p>
+              <div id="records"></div>
+            </section>
+            <section>
+              <h2>Proposed dispatch</h2>
+              <p>
+                Planning window 10 PM – 4 AM IST. Confirm locations, eligibility
+                and capacity with crews before dispatch. No automatic dispatch
+                or rescue confirmation.
+              </p>
+              <form id="compute">
+                <label
+                  >Current temperature (°C)<input
+                    name="temperature"
+                    type="number"
+                    step="any"
+                    min="-20"
+                    max="55"
+                    required /></label
+                ><button>Calculate routes</button>
+              </form>
+              <div id="plan"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

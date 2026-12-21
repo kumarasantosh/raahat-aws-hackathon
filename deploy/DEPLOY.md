@@ -1,64 +1,37 @@
-# Deploy Raahat on AWS (about 45 minutes, all in the AWS console)
+# Raahat operator stack
 
-Live stack: **Amazon EC2** runs the tested FastAPI + OR-Tools server and the static Next.js app; **Amazon CloudFront** gives it an HTTPS URL; **Amazon Bedrock (Nova via Strands Agents)** extracts report fields; **Amazon Location Service** supplies the road travel-time matrix; **Amazon CloudWatch** keeps logs. The fully serverless design in `template.yaml` (API Gateway, Lambda, DynamoDB, EventBridge, S3) is the scale-out path and is documented, not claimed as live.
+Use [edge.yaml](edge.yaml) for operator dispatch. The earlier manual EC2 scripts and the separate root SAM development project are outside the production build. The [build script](build-image.sh) copies an explicit list of application files. It excludes fixtures, historical shelter snapshots, local sessions and development entry points.
 
-Region: **ap-south-1 (Mumbai)** unless a step says otherwise. Keep an AWS Budget alert at $5 on.
+## Request path
 
-## 0. Push the code (on your Mac, repo root)
+CloudFront accepts HTTPS requests from the configured IPv4 address. A private EC2 VPC origin serves the console on port 8080. The gateway verifies a bearer key against AWS Secrets Manager, signs the JSON request with its instance role and calls the IAM-protected API Gateway route. The generated key stays out of the frontend bundle and stack outputs.
+
+Lambda runs the dispatch service from the same ARM64 image using a separate entry point. DynamoDB stores one revisioned record per shift. The operator can maintain up to 200 active entries within a 350 KB serialized payload. Each write checks the current revision. The shift rolls over at 04:00 IST. DynamoDB TTL is set 24 hours after the most recent write. Physical deletion is asynchronous.
+
+Proposals expire after five minutes or earlier when availability expires or the shift ends. Operators must refresh after other edits, verify every destination with the crew and update remaining capacity themselves. The console does not track vehicles or send dispatch orders.
+
+## Local verification
+
+Use Python 3.12 in a virtual environment, Docker with ARM64 support and pipx. These commands do not provision resources.
+
 ```sh
-git add -A && git commit -m "Live weather, Bedrock parse and Location matrix in the single server; EC2 deploy; stronger evidence" && git push -u origin main
+python -m pip install -r requirements-dev.txt -r backend/requirements.txt
+python -m pytest -q
+pipx run cfn-lint -r ap-south-1 -t template.yaml deploy/edge.yaml
+./deploy/build-image.sh
+docker run --rm -d --name raahat-check --user 10001 -p 127.0.0.1:8097:8080 raahat-operations:local
+# After startup, check the console and expect HTTP 403 for an unauthenticated call.
+curl -fsS http://127.0.0.1:8097/
+curl -i -X POST http://127.0.0.1:8097/dispatch
+docker stop raahat-check
 ```
-Repo must be public. Confirm the history starts today.
 
-## 1. Bedrock model id (2 min)
-CloudShell (top bar icon) in ap-south-1:
-```sh
-aws bedrock list-inference-profiles --region ap-south-1 --query "inferenceProfileSummaries[?contains(inferenceProfileId,'nova')].inferenceProfileId"
-```
-Copy a Nova Lite id (e.g. `apac.amazon.nova-lite-v1:0`). If empty, repeat with `--region us-east-1` and use `us-east-1` as NOVA_REGION.
-Quick test: `aws bedrock-runtime converse --region ap-south-1 --model-id <id> --messages '[{"role":"user","content":[{"text":"hi"}]}]'`
+[Operator tests](../backend/tests/test_operations.py) exercise authorization, SigV4 signing, DynamoDB writes, conflict rejection, routing, expiry and rollover. [Service tests](../backend/tests/test_aws_services.py) use Botocore Stubber to exercise Bedrock Converse and Amazon Location CalculateRouteMatrix. They do not establish live model accuracy, service permissions or cloud availability.
 
-## 2. Amazon Location check (2 min)
-Console → Amazon Location Service. If it opens in ap-south-1, keep LOCATION_REGION=ap-south-1. If the service is not offered there, switch to the nearest region that has it (for example ap-southeast-1) and use that value. No resource needs creating: the route matrix API is called with the instance role.
+## Infrastructure prerequisites
 
-## 3. IAM role for the instance (5 min)
-IAM → Roles → Create role → AWS service → EC2 → Next → Create policy → JSON → paste `deploy/iam-policy.json` → name `RaahatPolicy` → attach to role `RaahatEC2Role`. Also attach `CloudWatchAgentServerPolicy` (optional).
-
-## 4. Launch the instance (10 min)
-EC2 → Launch instance:
-- Name `raahat` · AMI **Ubuntu Server 24.04 LTS** · Type **t3.small** (t3.micro works but builds slowly; free-tier credits cover t3.small for days)
-- Key pair: proceed without one (use EC2 Instance Connect)
-- Network: allow **HTTP (80)** from anywhere; SSH from My IP
-- Storage 20 GiB
-- Advanced → IAM instance profile **RaahatEC2Role**
-- Advanced → User data: paste `deploy/ec2-user-data.sh` after editing REPO_URL, NOVA_PROFILE, NOVA_REGION, LOCATION_REGION, USE_ROUTES
-Launch. Wait ~8 minutes, then open `http://<public-dns>/health`: expect `{"ok":true,"bedrock":true,"routes":true}`.
-Logs: EC2 Instance Connect → `sudo journalctl -u raahat -f` (setup log: `sudo tail -f /var/log/cloud-init-output.log`).
-
-## 5. HTTPS with CloudFront (10 min)
-CloudFront → Create distribution:
-- Origin domain: the instance **Public IPv4 DNS**, protocol **HTTP only**, port 80
-- Viewer protocol: Redirect HTTP to HTTPS · Allowed methods: **GET, HEAD, OPTIONS, PUT, POST, PATCH, DELETE**
-- Cache policy **CachingDisabled** · Origin request policy **AllViewerExceptHostHeader** (forwards the Authorization header)
-- No WAF needed for the demo
-Wait until Deployed; your live URL is `https://dxxxx.cloudfront.net`.
-Tip: give the instance an **Elastic IP** first so the origin DNS never changes.
-
-## 6. Verify on the live URL (incognito and phone)
-1. Landing shows the DUSIB snapshot and the proof strip.
-2. Watch a simulated night → board header shows **°C feels like** (live Open-Meteo), not "assumed".
-3. Report → paste `Kashmere Gate ISBT ke bahar flyover ke neeche ek buzurg aadmi so rahe hain, kambal nahi hai` → **Extract fields with Bedrock** → chips fill (elderly, no blanket).
-4. Map info chip no longer says "Approx. travel" when the Location matrix answered.
-5. Manage shelter → mark full → route changes.
-
-## 7. Updating
-Push to GitHub, then on the instance: `sudo bash /home/ubuntu/raahat/deploy/update.sh`.
-
-## 8. After results
-Stop the instance and delete the CloudFront distribution to stop charges.
-
-## Before pushing: rebuild and check the redesign on your Mac
-```sh
-npm run build --prefix web && .venv/bin/python local.py   # open http://127.0.0.1:8080
-.venv/bin/python e2e/smoke.py                              # refreshes docs/*.png screenshots
-```
+- Supply an existing VPC with DNS, an internet gateway, a private subnet with NAT egress and the regional CloudFront origin-facing managed prefix list ID. Choose one trusted operator IPv4 address.
+- Supply the same-region private ECR repository and an ARM64 single-image SHA-256 digest. Both runtimes use this digest. The instance boot script runs on first boot. Replace the instance when changing the image.
+- Leave NovaProfile empty and UseRoutes at 0 until the services are authorized. Enabling either grants the corresponding Lambda permission. Use only de-identified call notes. Bedrock receives those notes on request. Location receives coordinates when enabled.
+- The console supports a single shared operator key. Restrict Secrets Manager access and rotate the key when access changes. Require individual identities and an audit policy before wider operational use.
+- Review charges for networking, hosting, storage and API calls before provisioning. Verify the stack, access controls, dispatch rules and data handling with authorized operators before using real cases.

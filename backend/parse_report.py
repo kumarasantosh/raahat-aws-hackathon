@@ -22,6 +22,7 @@ def extract(text):
         model_id=os.environ["NOVA_PROFILE"],
         region_name=os.environ["NOVA_REGION"],
         temperature=0,
+        streaming=False,
     )
     agent = Agent(
         model=model,
@@ -31,7 +32,7 @@ def extract(text):
     result = agent.structured_output(Extraction, prompt=text)
     if not all(q in text for q in result.sourceQuotes):
         raise ValueError
-    return result.model_dump()
+    return {**result.model_dump(), "provider": "bedrock"}
 
 
 def handler(event, context):

@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f3f5ee;
+  color: #173d38;
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+header,
+nav,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  padding: 17px 5%;
+  background: #123d36;
+  color: white;
+  justify-content: space-between;
+}
+header strong {
+  font-size: 24px;
+}
+header span {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  color: #b5dfd3;
+}
+main {
+  width: min(1120px, 92%);
+  margin: 26px auto;
+}
+nav {
+  margin-bottom: 18px;
+}
+nav b,
+.row span {
+  flex: 1;
+}
+.grid,
+.pair {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(300px, 2fr) 3fr;
+}
+.pair {
+  grid-template-columns: 1fr 1fr;
+}
+section,
+#login {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #dbe4dc;
+}
+#login {
+  max-width: 420px;
+  margin: 10vh auto 0;
+}
+h1,
+h2,
+h3 {
+  margin: 0 0 12px;
+}
+h2 {
+  font-size: 21px;
+}
+h3 {
+  font-size: 16px;
+  margin-top: 20px;
+}
+p {
+  color: #4a625f;
+}
+label {
+  font-weight: 600;
+  font-size: 14px;
+}
+input:not([type="checkbox"]),
+select,
+textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  border-radius: 6px;
+  padding: 10px;
+  border: 1px solid #b7c9c4;
+  background: #fafcfb;
+  margin: 5px 0 14px;
+  font: inherit;
+  color: inherit;
+}
+label:has(input[type="checkbox"]) {
+  display: block;
+  margin-bottom: 10px;
+}
+button {
+  border: 0;
+  border-radius: 7px;
+  padding: 11px 16px;
+  color: white;
+  background: #006954;
+  cursor: pointer;
+  font-weight: 650;
+}
+button:hover {
+  background: #194940;
+}
+button:disabled {
+  opacity: 0.6;
+}
+.row {
+  border-top: 1px solid #e0e7e5;
+  padding: 10px 0;
+  overflow-wrap: anywhere;
+}
+.row button,
+#exit {
+  background: #edf2ef;
+  color: #274a42;
+}
+#notice:not(:empty) {
+  background: #fff1ce;
+  color: #793c0f;
+  padding: 14px;
+  border-radius: 10px;
+  position: sticky;
+  top: 6px;
+}
+#plan {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  section {
+    padding: 17px;
+  }
+}

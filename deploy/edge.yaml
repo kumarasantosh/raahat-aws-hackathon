@@ -1,0 +1,264 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Raahat operator dispatch with CloudFront, EC2, API Gateway, Lambda and DynamoDB
+Parameters:
+  Vpc:
+    Type: AWS::EC2::VPC::Id
+  Subnet:
+    Type: AWS::EC2::Subnet::Id
+    Description: Private subnet with NAT egress in a VPC with an internet gateway and DNS enabled
+  CloudFrontPrefix:
+    Type: String
+    AllowedPattern: 'pl-[0-9a-f]+'
+    Description: Regional com.amazonaws.global.cloudfront.origin-facing prefix list ID
+  ViewerIPv4:
+    Type: String
+    AllowedPattern: '([0-9]{1,3}\.){3}[0-9]{1,3}'
+    Description: Only this public IP may use the console
+  Repository:
+    Type: String
+    AllowedPattern: '[a-z0-9][a-z0-9._/-]+'
+  Digest:
+    Type: String
+    AllowedPattern: 'sha256:[a-f0-9]{64}'
+  Ami:
+    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
+    Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-arm64
+  NovaProfile:
+    Type: String
+    Default: ''
+    AllowedPattern: '(|[a-z0-9.-]*amazon\.nova[a-z0-9.:-]+)'
+  UseRoutes:
+    Type: String
+    Default: '0'
+    AllowedValues: ['0','1']
+Conditions:
+  ParseEnabled: !Not [!Equals [!Ref NovaProfile, '']]
+  RoutesEnabled: !Equals [!Ref UseRoutes, '1']
+Resources:
+  Logs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      RetentionInDays: 7
+  Role:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: {Service: ec2.amazonaws.com}
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: RaahatRuntime
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: ecr:GetAuthorizationToken
+                Resource: '*'
+              - Effect: Allow
+                Action: [ecr:BatchGetImage, ecr:GetDownloadUrlForLayer, ecr:BatchCheckLayerAvailability]
+                Resource: !Sub 'arn:${AWS::Partition}:ecr:${AWS::Region}:${AWS::AccountId}:repository/${Repository}'
+              - Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !GetAtt Logs.Arn
+              - Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Ref OperatorSecret
+              - Effect: Allow
+                Action: execute-api:Invoke
+                Resource: !Sub 'arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/$default/POST/dispatch'
+  OperatorSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      GenerateSecretString:
+        PasswordLength: 48
+        ExcludePunctuation: true
+  Shifts:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions: [{AttributeName: shiftId, AttributeType: S}]
+      KeySchema: [{AttributeName: shiftId, KeyType: HASH}]
+      SSESpecification: {SSEEnabled: true}
+      TimeToLiveSpecification: {AttributeName: expires, Enabled: true}
+  PlannerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: {Service: lambda.amazonaws.com}
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: Dispatch
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:PutItem]
+                Resource: !GetAtt Shifts.Arn
+              - Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !GetAtt Logs.Arn
+              - !If
+                - ParseEnabled
+                - Effect: Allow
+                  Action: [bedrock:InvokeModel, bedrock:InvokeModelWithResponseStream]
+                  Resource:
+                    - !Sub 'arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${NovaProfile}'
+                    - !Sub 'arn:${AWS::Partition}:bedrock:*::foundation-model/amazon.nova*'
+                - !Ref AWS::NoValue
+              - !If
+                - RoutesEnabled
+                - Effect: Allow
+                  Action: geo-routes:CalculateRouteMatrix
+                  Resource: !Sub 'arn:${AWS::Partition}:geo-routes:${AWS::Region}::provider/default'
+                - !Ref AWS::NoValue
+  Planner:
+    Type: AWS::Lambda::Function
+    Properties:
+      Role: !GetAtt PlannerRole.Arn
+      Architectures: [arm64]
+      MemorySize: 3008
+      Timeout: 28
+      PackageType: Image
+      Code:
+        ImageUri: !Sub '${AWS::AccountId}.dkr.ecr.${AWS::Region}.${AWS::URLSuffix}/${Repository}@${Digest}'
+      ImageConfig:
+        EntryPoint: [/lambda-entrypoint.sh]
+        Command: [operations.service.handler]
+      LoggingConfig:
+        LogGroup: !Ref Logs
+      Environment:
+        Variables:
+          TABLE: !Ref Shifts
+          USE_ROUTES: !Ref UseRoutes
+          LOCATION_REGION: !Ref AWS::Region
+          NOVA_REGION: !Ref AWS::Region
+          NOVA_PROFILE: !Ref NovaProfile
+  Api:
+    Type: AWS::ApiGatewayV2::Api
+    Properties:
+      Name: !Sub 'raahat-${AWS::StackName}'
+      ProtocolType: HTTP
+  Integration:
+    Type: AWS::ApiGatewayV2::Integration
+    Properties:
+      ApiId: !Ref Api
+      IntegrationType: AWS_PROXY
+      IntegrationUri: !GetAtt Planner.Arn
+      PayloadFormatVersion: '2.0'
+      TimeoutInMillis: 30000
+  Route:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref Api
+      RouteKey: POST /dispatch
+      AuthorizationType: AWS_IAM
+      Target: !Sub 'integrations/${Integration}'
+  Stage:
+    Type: AWS::ApiGatewayV2::Stage
+    Properties:
+      ApiId: !Ref Api
+      AutoDeploy: true
+      StageName: '$default'
+      DefaultRouteSettings:
+        ThrottlingRateLimit: 5
+        ThrottlingBurstLimit: 10
+  Invoke:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref Planner
+      Principal: apigateway.amazonaws.com
+      Action: lambda:InvokeFunction
+      SourceArn: !Sub 'arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/*/POST/dispatch'
+  Profile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles: [!Ref Role]
+  Firewall:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      VpcId: !Ref Vpc
+      GroupDescription: CloudFront origin traffic only
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 8080
+          ToPort: 8080
+          SourcePrefixListId: !Ref CloudFrontPrefix
+  Server:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: !Ref Ami
+      InstanceType: t4g.medium
+      IamInstanceProfile: !Ref Profile
+      MetadataOptions: {HttpTokens: required, HttpPutResponseHopLimit: 2}
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          AssociatePublicIpAddress: false
+          GroupSet: [!Ref Firewall]
+          SubnetId: !Ref Subnet
+      UserData:
+        Fn::Base64: !Sub |
+          #!/bin/bash
+          set -euo pipefail
+          dnf install -y docker
+          systemctl enable --now docker
+          registry=${AWS::AccountId}.dkr.ecr.${AWS::Region}.${AWS::URLSuffix}
+          aws ecr get-login-password --region ${AWS::Region} | docker login --username AWS --password-stdin "$registry"
+          docker pull "$registry/${Repository}@${Digest}"
+          docker logout "$registry"
+          docker run -d --restart always --name raahat --user 10001 -p 8080:8080 \
+            --log-driver awslogs --log-opt awslogs-region=${AWS::Region} --log-opt awslogs-group=${Logs} \
+            -e AWS_DEFAULT_REGION=${AWS::Region} -e OPERATOR_SECRET=${OperatorSecret} -e DISPATCH_URL=${Api.ApiEndpoint}/dispatch "$registry/${Repository}@${Digest}"
+  Origin:
+    Type: AWS::CloudFront::VpcOrigin
+    Properties:
+      VpcOriginEndpointConfig:
+        Name: !Sub 'raahat-${AWS::Region}-${AWS::StackName}'
+        Arn: !Sub 'arn:${AWS::Partition}:ec2:${AWS::Region}:${AWS::AccountId}:instance/${Server}'
+        HTTPPort: 8080
+        HTTPSPort: 443
+        OriginProtocolPolicy: http-only
+        OriginSSLProtocols: [TLSv1.2]
+  ViewerGate:
+    Type: AWS::CloudFront::Function
+    Properties:
+      Name: !Sub 'raahat-${AWS::StackName}'
+      AutoPublish: true
+      FunctionConfig:
+        Comment: Restrict dispatch and metered calls to the console operator
+        Runtime: cloudfront-js-2.0
+      FunctionCode: !Sub |
+        function handler(event) {
+          if (event.viewer.ip !== '${ViewerIPv4}') return {statusCode: 403, statusDescription: 'Forbidden'};
+          return event.request;
+        }
+  Site:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        IPV6Enabled: false
+        Origins:
+          - Id: dispatch
+            DomainName: !GetAtt Server.PrivateDnsName
+            VpcOriginConfig:
+              VpcOriginId: !GetAtt Origin.Id
+              OriginReadTimeout: 60
+        DefaultCacheBehavior:
+          TargetOriginId: dispatch
+          ViewerProtocolPolicy: redirect-to-https
+          AllowedMethods: [GET, HEAD, OPTIONS, PUT, PATCH, POST, DELETE]
+          CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad
+          OriginRequestPolicyId: b689b0a8-53d0-40ab-baf2-68738e2966ac
+          FunctionAssociations:
+            - EventType: viewer-request
+              FunctionARN: !GetAtt ViewerGate.FunctionARN
+Outputs:
+  OperatorUrl:
+    Value: !Sub 'https://${Site.DomainName}'
